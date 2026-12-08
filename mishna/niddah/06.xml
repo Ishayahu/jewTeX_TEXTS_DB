@@ -6,6 +6,24 @@
       <p-ai id="mishna-niddah-6-1-2">Если верхний признак появился прежде нижнего, хотя это невозможно<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="48a:Хотя это невозможно">РаШИ</link>, раби Меир говорит: она не совершает ни халицу, ни ибум; мудрецы говорят: может совершить халицу или вступить в ибум.</p-ai>
       <p-ai id="mishna-niddah-6-1-3">Ибо сказали: нижний признак может появиться раньше верхнего, но верхний признак не может появиться раньше нижнего<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="48a:Верхний не раньше нижнего">РаШИ</link>.</p-ai>
     </header>
+    <header type="mishna" level="1" name="2">
+      <p-ai id="mishna-niddah-6-2-1">Подобно этому: всякий глиняный сосуд, который впускает<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="49a:Впускает">РаШИ</link> [жидкость], выпускает<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="49a:Выпускает">РаШИ</link> [её], а есть выпускающий, но не впускающий<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="49a:Есть выпускающий">РаШИ</link>.</p-ai>
+      <p-ai id="mishna-niddah-6-2-2">Всякий член<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="49a:Всякий член">РаШИ</link>, у которого есть ноготь, имеет кость<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="49a:Есть ноготь — есть кость">РаШИ</link>, а есть имеющий кость, но не имеющий ногтя<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="49a:Есть кость и нет ногтя">РаШИ</link>.</p-ai>
+    </header>
+    <header type="mishna" level="1" name="3">
+      <p-ai id="mishna-niddah-6-3-1">Всё, что становится нечистым мидрасом [зава], становится нечистым нечистотой мёртвого<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="49a:Нечистота мидрас и мёртвого">РаШИ</link>.</p-ai>
+      <p-ai id="mishna-niddah-6-3-2">А есть то, что становится нечистым нечистотой мёртвого, но не становится нечистым мидрасом<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="49a:А есть">РаШИ</link>.</p-ai>
+    </header>
+    <header type="mishna" level="1" name="4">
+      <header type="ref" name="Дела о жизни и смерти"><p-ai id="mishna-niddah-6-4-1">Всякий, кто пригоден судить дела о жизни и смерти<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="49b:Пригоден судить дела о жизни и смерти">РаШИ</link>, пригоден судить имущественные дела; а есть пригодный судить имущественные дела, но непригодный судить дела о жизни и смерти.</p-ai></header>
+      <header type="ref" name="Суд и свидетельство"><p-ai id="mishna-niddah-6-4-2">Всякий, кто пригоден судить, пригоден свидетельствовать; а есть пригодный свидетельствовать, но непригодный судить.</p-ai></header>
+    </header>
+    <header type="mishna" level="1" name="5">
+      <p-ai id="mishna-niddah-6-5-1">Всё, что обязано десятинами, воспринимает нечистоту пищи<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="50a:Всё, обязанное десятинами, воспринимает нечистоту пищи">РаШИ</link>; а есть воспринимающее нечистоту пищи, но не обязанное десятинами.</p-ai>
+    </header>
+    <header type="mishna" level="1" name="6">
+      <p-ai id="mishna-niddah-6-6-1">Всё, что обязано пеа, обязано десятинами; а есть обязанное десятинами, но не обязанное пеа.</p-ai>
+    </header>
     <header type='mishna' level='1' name='10'>
       <header type='ref' name='Часть 1'>
         <p>Всё, что требует благословение после — требует благословение перед.</p>
