@@ -32,9 +32,9 @@
   <daf number="490" name="49a">
     <p-ai idx="1" id="niddah-49a-1">А если хочешь, скажи: это раби Шимон, и [речь идёт] о периоде после срока, а презумпции Ровы он не принимает<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="49a:Раби Шимон и после срока">РаШИ</link>.</p-ai>
     <p-ai idx="2" id="niddah-49a-2">«Поскольку сказали: возможно» и так далее.</p-ai>
-    <p-ai idx="3" id="niddah-49a-3">Для чего это ещё [нужно]? Ведь это уже учили в начале [Мишны]!</p-ai>
-    <p-ai idx="4" id="niddah-49a-4">А если скажешь, что он хочет установить анонимную Мишну согласно мудрецам<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="49a:Установить анонимное мнение мудрецов">РаШИ</link>, — очевидно: [в споре] одного и многих закон согласно многим!</p-ai>
-    <p-ai idx="5" id="niddah-49a-5">Можно было бы сказать: довод раби Меира представляется логичным, ибо ему помогают стихи<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="49a:Стихи">РаШИ</link>. [Мишна] сообщает нам [что это не так].</p-ai>
+    <p idx="3" id="niddah-49a-3">Для чего это ещё [нужно]? Ведь это уже учили в начале [Мишны]!</p>
+    <p idx="4" id="niddah-49a-4">А если скажешь, что он хочет установить анонимную Мишну согласно мудрецам<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="49a:Установить анонимное мнение мудрецов">РаШИ</link>, — очевидно: [в споре] одного и многих закон согласно многим!</p>
+    <p idx="5" id="niddah-49a-5">Можно было бы сказать: довод раби Меира представляется логичным, ибо ему помогают стихи<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="49a:Стихи">РаШИ</link>. [Мишна] сообщает нам [что это не так].</p>
     <p-ai idx="6" id="niddah-49a-6">А если хочешь, скажи: потому что он хочет учить: «Подобно этому».</p-ai>
     <quote author="mishna" book="niddah" chapter="6" mishna="2" />
     <quote author="mishna" book="niddah" chapter="6" mishna="3" />
