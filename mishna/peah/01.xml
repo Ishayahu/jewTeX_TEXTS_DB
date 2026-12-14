@@ -1,0 +1,9 @@
+<?xml version="1.0" standalone="yes"?>
+<content>
+  <header level="0" type="chapter" name="1" verbouse_name="Общие правила пеа" text_link="https://he.wikisource.org/wiki/משנה_פאה_א_ד">
+    <header level="1" type="mishna" name="4">
+      <header level="2" type="ref" name="Общее правило"><p-ai>Общее правило сказали о пеа<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="50a:Относительно пеа">РаШИ</link>: всё, что является пищей, охраняется [хозяином], растёт из земли, собирается одновременно и вносится на хранение<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="50a:Вносит на хранение">РаШИ</link>, обязано пеа.</p-ai></header>
+      <p-ai>И зерновые и бобовые входят в это правило.</p-ai>
+    </header>
+  </header>
+</content>

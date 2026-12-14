@@ -6,4 +6,10 @@
   <header level='0' type="siman" name=''>
     <p></p>
   </header>
+  <header level="0" type="siman" name="Закон соответствует анонимной Мишне"><p-ai>Закон соответствует анонимной Мишне.</p-ai></header>
+  <header level="0" type="siman" name="Включить слепого на один глаз"><p-ai>Включить слепого на один глаз.</p-ai></header>
+  <header level="0" type="siman" name="Эльшин, посеянные для животного">
+    <header level="1" type="ref" name="Условие"><p-ai>Эльшин<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="50a:Эльшин">РаШИ</link>, которые первоначально посеял для животного, а затем передумал [и предназначил] их человеку,</p-ai></header>
+    <header level="1" type="ref" name="Закон"><p-ai>требуют намерения, когда будут сорваны<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="50b:Требуют намерения после срывания">РаШИ</link>.</p-ai></header>
+  </header>
 </content>
