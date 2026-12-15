@@ -24,6 +24,16 @@
     <header type="mishna" level="1" name="6">
       <p-ai id="mishna-niddah-6-6-1">Всё, что обязано пеа, обязано десятинами; а есть обязанное десятинами, но не обязанное пеа.</p-ai>
     </header>
+    <header type="mishna" level="1" name="7">
+      <p-ai id="mishna-niddah-6-7-1">Всё, что обязано первым остригом, обязано дарами; а есть обязанное дарами, но не обязанное первым остригом.</p-ai>
+    </header>
+    <header type="mishna" level="1" name="8">
+      <p-ai id="mishna-niddah-6-8-1">Всё, для чего есть биур<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Всё, для чего есть биур">Раши</link>, подчинено законам седьмого года<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Действуют законы седьмого года">Раши</link>; а есть то<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:А есть">Раши</link>, что подчинено законам седьмого года, но для чего нет биура.</p-ai>
+    </header>
+    <header type="mishna" level="1" name="9">
+      <p-ai id="mishna-niddah-6-9-1">Всё, у чего есть чешуя<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Чешуя">Раши</link>, имеет плавник<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Плавник">Раши</link>; а есть имеющее плавник, но не имеющее чешуи.</p-ai>
+      <p-ai id="mishna-niddah-6-9-2">Всё, у чего есть рога, имеет копыта<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Есть копыта">Раши</link>; а есть имеющее копыта<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Есть имеющее копыта">Раши</link>, но не имеющее рогов.</p-ai>
+    </header>
     <header type='mishna' level='1' name='10'>
       <header type='ref' name='Часть 1'>
         <p>Всё, что требует благословение после — требует благословение перед.</p>

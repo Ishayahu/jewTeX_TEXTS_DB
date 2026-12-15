@@ -106,37 +106,55 @@
     <p-ai idx="18" id="niddah-50b-18">Что значит «не подпадает под это»? Сказал Рова: так они сказали ему: «Нет! Если ты сказал…»</p-ai>
   </daf>
   <daf number="510" name="51a">
-    <p></p>
-    <header type="ref" name="">
-      <p></p>
-    </header>
-    <p></p>
+    <p-ai idx="1" id="niddah-51a-1">о тяжёлой нечистоте, которая не делает подобного себе<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Тяжёлая нечистота не делает подобного себе">Раши</link>, скажешь ли о лёгкой нечистоте, которая делает подобного себе?»</p-ai>
+    <p-ai idx="2" id="niddah-51a-2">Сказал ему Абайе: тем более! Если тяжёлая нечистота, которая легче [в том отношении], что не делает подобного себе, делает нечистым без намерения, то лёгкая нечистота, которая строже [в том отношении], что делает подобного себе, — разве не следует, что она делает нечистым без намерения?</p-ai>
+    <p-ai idx="3" id="niddah-51a-3">Но сказал рав Шешет: так он говорит: «Нет! Если ты сказал о тяжёлой нечистоте, которая не требует подготовки [к нечистоте], скажешь ли о лёгкой нечистоте, которая требует подготовки?»</p-ai>
+    <p-ai idx="4" id="niddah-51a-4">А разве она требует подготовки? Ведь мы учили: «Три положения сказаны о падали чистой птицы: требует намерения, делает нечистым только в глотке и не требует подготовки».</p-ai>
+    <p-ai idx="5" id="niddah-51a-5">Пусть подготовка посредством шереца<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Подготовка посредством шереца">Раши</link> ей не нужна, но подготовка водой ей нужна. Чем отличается подготовка посредством шереца, которая не нужна, — [это] согласно тому, что учили в доме раби Ишмаэля. Но и подготовка водой пусть не будет нужна, согласно тому, что учили в доме раби Ишмаэля!</p-ai>
+    <p-ai idx="6" id="niddah-51a-6">Ибо учили в доме раби Ишмаэля: «На всякое семя посева, которое сеют» (Ваикра 11:37): как семена, которые не делают в итоге нечистым тяжёлой нечистотой<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Не делают в итоге нечистым тяжёлой нечистотой">Раши</link>, требуют подготовки, так и всё, что не делает в итоге нечистым тяжёлой нечистотой, требует подготовки. Исключается падаль чистой птицы, которая делает в итоге нечистым тяжёлой нечистотой, — она не требует подготовки.</p-ai>
+    <p-ai idx="7" id="niddah-51a-7">Но сказал Рова, а некоторые говорят — рав Папа: [имелась в виду] категория тяжёлой нечистоты в мире [вообще] и категория лёгкой нечистоты в мире [вообще]<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Категория тяжёлой нечистоты и категория лёгкой нечистоты">Раши</link>.</p-ai>
+    <p-ai idx="8" id="niddah-51a-8">Сказал Рова: и признаёт раби Йоханан относительно десятины<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Относительно десятины">Раши</link>, что намерение при соединении [с землёй] считается намерением.</p-ai>
+    <p-ai idx="9" id="niddah-51a-9">Сказал Рова: откуда я говорю это? Ибо учили: «Сеа<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Сеа">Раши</link>, эзов и корнит<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Корнит">Раши</link> во дворе, если охранялись<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Охранялись">Раши</link>, обязаны [десятиной]». Каковы обстоятельства? Если скажешь, что первоначально он посеял их для человека, нужно ли это говорить? Но разве не [речь о том], что первоначально посеял их для животного<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Но разве не посеял для животного">Раши</link>, и сказано: если охранялись, обязаны?</p-ai>
+    <p-ai idx="10" id="niddah-51a-10">Сказал рав Аши: здесь занимаемся двором, в котором они выросли сами собой, а без особого указания предназначены для человека<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Предназначены для человека">Раши</link>; и так он говорит: если двор охраняет свои плоды, они обязаны, а если нет — освобождены.</p-ai>
+    <p-ai idx="11" id="niddah-51a-11">Возразил рав Аши<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Возразил рав Аши">Раши</link>: «Всё, что обязано десятинами, воспринимает нечистоту пищи». А если это так<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Если это так">Раши</link>, ведь есть эти [растения], которые обязаны десятиной и не воспринимают нечистоту пищи!</p-ai>
+    <p-ai idx="12" id="niddah-51a-12">Сказал Рова: так он говорит: всякий вид, обязанный десятиной, воспринимает нечистоту пищи.</p-ai>
+    <p-ai idx="13" id="niddah-51a-13">Так же разумно [сказать], поскольку в конце сказано: «Всё, что обязано первым остригом<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Первый остриг">Раши</link>, обязано дарами<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Дары">Раши</link>; а есть обязанное дарами<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Есть обязанное дарами">Раши</link>, но не обязанное первым остригом». А если это так, ведь есть трефа, которая обязана первым остригом и не обязана дарами!</p-ai>
+    <p-ai idx="14" id="niddah-51a-14">Сказал Равина: чьё это мнение? Раби Шимона. Ибо учили: раби Шимон освобождает трефу от первого острига.</p-ai>
+    <p-ai idx="15" id="niddah-51a-15">Сказал рав Шими бар Аши: приди и услышь<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Приди и услышь">Раши</link>: «Тот, кто объявляет свой виноградник бесхозным, а утром встаёт и собирает его урожай, обязан [оставить] перет, олелот, шихеха и пеа, но освобождён от десятины<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Освобождён от десятины">Раши</link>». А ведь мы учили: «Всё, что обязано пеа, обязано десятинами»!</p-ai>
+    <p-ai idx="16" id="niddah-51a-16">Но разве не следует отсюда, что он учит о виде? Следует.</p-ai>
+    <p-ai idx="17" id="niddah-51a-17">Учили там<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Учили там">Раши</link>: «Мудрецы согласны с раби Акивой<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51a:Мудрецы согласны с раби Акивой">Раши</link> относительно сеющего шабат [укроп] или горчицу в двух или трёх местах: он даёт пеа с каждого отдельно».</p-ai>
   </daf>
   <daf number="515" name="51b">
-    <p></p>
-    <p></p>
+    <p-ai idx="1" id="niddah-51b-1">А ведь шабат<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:А ведь шабат">Раши</link>, который обязан пеа, обязан и десятиной, ибо учили: «Всё, что обязано пеа, обязано десятинами». А раз обязан десятиной, воспринимает нечистоту пищи. Следовательно, всё, что предназначено для вкуса<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Для вкуса">Раши</link>, воспринимает нечистоту пищи, ведь этот шабат предназначен для вкуса.</p-ai>
+    <p-ai idx="2" id="niddah-51b-2">И противопоставили этому: «Кошт, химум<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Химум">Раши</link>, верхушки благовонных растений, теа<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Теа">Раши</link>, хильтит, перец и лепёшка хариа<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Лепёшка хариа">Раши</link> покупаются на деньги [второй] десятины, но не воспринимают нечистоту пищи», — слова раби Акивы.</p-ai>
+    <p-ai idx="3" id="niddah-51b-3">Сказал ему раби Йоханан бен Нури: «Если покупаются на деньги десятины, почему не воспринимают нечистоту пищи? А если не воспринимают, то и их не следует покупать на деньги десятины<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:И их также не покупают на деньги десятины">Раши</link>».</p-ai>
+    <p-ai idx="4" id="niddah-51b-4">И сказал раби Йоханан бен Нури: «Сосчитались и решили<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Сосчитались и решили">Раши</link>, что они не покупаются на деньги десятины и не воспринимают нечистоту пищи».</p-ai>
+    <p-ai idx="5" id="niddah-51b-5">Сказал рав Хисда: когда учили то [о пеа], [речь] о шабате, предназначенном для камаха<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Для камаха">Раши</link>.</p-ai>
+    <p-ai idx="6" id="niddah-51b-6">Сказал рав Аши: я изложил это положение перед равом Каханой<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Я изложил это положение">Раши</link>. [Он] сказал: не говори, что [речь] о шабате, предназначенном<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Предназначенный">Раши</link> для камаха, а без особого указания — для блюда. Но обычно шабат предназначен для камаха<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Но обычно шабат предназначен для камаха">Раши</link>.</p-ai>
+    <p-ai idx="7" id="niddah-51b-7">Ибо учили: «Шабат<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Ибо учили: шабат">Раши</link>, после того как придал вкус блюду, не имеет закона трумы<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Нет в нём закона трумы">Раши</link> и не воспринимает нечистоту пищи». Следовательно, пока не придал вкус блюду, имеет закон трумы и воспринимает нечистоту пищи.</p-ai>
+    <p-ai idx="8" id="niddah-51b-8">А если придёт тебе в голову, что обычно он предназначен для блюда, то даже когда не придал вкус<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Даже если ещё не придал вкус">Раши</link>, обычно предназначен для блюда! Но разве не следует отсюда, что обычно он предназначен для камаха? Следует.</p-ai>
+    <quote author="mishna" book="niddah" chapter="6" mishna="7" />
+    <quote author="mishna" book="niddah" chapter="6" mishna="8" />
+    <p-ai idx="9" id="niddah-51b-9"><strong>Гемара.</strong> Например, лист луфа шоте<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Луф шоте">Раши</link> и данданы<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Лист луфа шоте и данданы">Раши</link>. А есть то, что подчинено законам седьмого года, но для чего нет биура: корень луфа шоте и корень данданы.</p-ai>
+    <p-ai idx="10" id="niddah-51b-10">Ибо написано: «И скоту твоему и дикому зверю, который в земле твоей, будет весь её урожай в пищу» (Ваикра 25:7). Всё время, пока дикое животное ест с поля, ты кормишь свой скот дома; исчезло для дикого животного с поля — удали для своего скота из дома. А эти не исчезают.</p-ai>
+    <quote author="mishna" book="niddah" chapter="6" mishna="9" />
+    <p-ai idx="11" id="niddah-51b-11"><strong>Гемара.</strong> Всё, у чего есть чешуя, — чистая рыба. Есть имеющее плавник, но не имеющее чешуи, — нечистая рыба<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Нечистая рыба">Раши</link>.</p-ai>
+    <p-ai idx="12" id="niddah-51b-12">Ведь мы полагаемся на чешую<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Полагаемся на чешую">Раши</link>; зачем же Милосердный написал плавник? Если бы Милосердный не написал плавник, я бы сказал: что такое чешуя, которую написал Милосердный? Плавник<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Я бы сказал: что такое чешуя">Раши</link>; и даже нечистая рыба [была бы разрешена]. Милосердный написал плавник и чешую.</p-ai>
+    <p-ai idx="13" id="niddah-51b-13">А теперь, когда Милосердный написал плавник и чешую, откуда нам, что чешуя — это покров<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Откуда чешуя означает покров">Раши</link>? Ибо написано: «И в панцирь из чешуек он был облачён» (Шмуэль I 17:5).</p-ai>
+    <p-ai idx="14" id="niddah-51b-14">Так пусть Милосердный напишет чешую и не потребуется плавник!</p-ai>
+    <p-ai idx="15" id="niddah-51b-15">Сказал раби Абау, и так учили в доме раби Ишмаэля: «Возвеличит Тору и прославит» (Йешаяу 42:21).</p-ai>
     <header type="ref" name="Всё, что требует благословения после...">
-    
-      <quote author='mishna' book='niddah' chapter='6' mishna='10' />
-      <p idx='19'>Что это должно добавить? [То есть, что это за вещи, на которые говорят благословение до, но не после?]</p>
-      <p>Добавить зелень.</p>
-      <p>
-        <span>А по мнению раби Ицхака, что надо благословлять за зелень</span>
-        <link upper='upper' author='shlomo_yitzchaki' book='rashi_al_niddah' chapter='6' siman_katan='51b:что надо благословлять на зелень'>РаШИ</link>
-        <span>, что это должно добавить?</span>
-      </p>
-      <p>Добавить воду.</p>
+    <quote author="mishna" book="niddah" chapter="6" mishna="10" />
+    <p-ai idx="19" id="niddah-51b-19"><strong>Гемара.</strong> Что это включает? [То есть, что требует благословения перед, но не после?]</p-ai>
+      <p id="niddah-51b-19a">Включает зелень.</p>
+      <p id="niddah-51b-19b"><span>А по мнению раби Ицхака, который благословляет на зелень</span><link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:что надо благословлять за зелень">Раши</link><span>, что это включает?</span></p>
+      <p id="niddah-51b-19c">Включает воду.</p>
       <header type="ref" name="Всё, что требует благословения после... А по мнению рав Попо?">
-        <p idx='20'>А по мнению рав Попо, который считает, что надо благословлять на воду, что это должно добавить?</p>
+        <p idx="20" id="niddah-51b-20">А по мнению рава Папы, который благословляет на воду, что это включает?</p>
       </header>
-      <p>
-        <span>Добавить заповеди</span>
-        <link upper='upper' author='shlomo_yitzchaki' book='rashi_al_niddah' chapter='6' siman_katan='51b:заповеди'>РаШИ</link>
-        <span>.</span>
-      </p>
-      <p>А по мнению жителей Израиля, которые благословляют после того, как заканчивают молитву: «…Который освятил нас своими заповедями и повелел нам соблюдать Свои законы», что это должно добавить?</p>
-      <p>Добавить</p>
-      <p></p>
+      <p id="niddah-51b-20a"><span>Включает заповеди</span><link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:заповеди">Раши</link><span>.</span></p>
+      <p-ai id="niddah-51b-20b">А по мнению жителей Запада [Земли Израиля], которые благословляют после того, как снимают свои тфилин: «Который освятил нас Своими заповедями и повелел нам соблюдать Его законы», что это включает?</p-ai>
+      <p-ai id="niddah-51b-20c">Включает</p-ai>
     </header>
   </daf>
   <daf number="520" name="52a">
