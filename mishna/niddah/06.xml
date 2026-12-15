@@ -43,5 +43,17 @@
       </header>
 			<p></p>
     </header>
+    <header type="mishna" level="1" name="11">
+      <p-ai id="mishna-niddah-6-11-1">Девочка, у которой появились два волоска, или совершает халицу, или вступает в ибум, и обязана всеми заповедями, о которых сказано в Торе.</p-ai>
+      <p-ai id="mishna-niddah-6-11-2">И также мальчик, у которого появились два волоска, обязан всеми заповедями, о которых сказано в Торе, и пригоден быть непокорным и мятежным сыном<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52a:Пригоден быть непокорным и мятежным сыном">Раши</link> с тех пор, как у него появились два волоска, до тех пор, пока не окружит борода — нижняя, а не верхняя<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52a:Нижняя, а не верхняя">Раши</link>; но мудрецы говорили чистым языком.</p-ai>
+      <p-ai id="mishna-niddah-6-11-3">Девочка, у которой появились два волоска, не может совершить миун. Раби Йеуда говорит: «Пока не умножится чёрное».</p-ai>
+    </header>
+    <header type="mishna" level="1" name="12">
+      <p-ai id="mishna-niddah-6-12-1">Два волоска, о которых сказано относительно [красной] коровы<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52b:Два волоска, о которых сказано относительно коровы">Раши</link>, и относительно язв<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52b:И относительно язв">Раши</link>, и о которых сказано повсюду<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52b:О которых сказано повсюду">Раши</link>, — [такой длины], чтобы можно было согнуть их концы к их основаниям, — слова раби Ишмаэля.</p-ai>
+      <p-ai id="mishna-niddah-6-12-2">Раби Элиэзер говорит: «Чтобы можно было захватить<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52b:Чтобы захватить">Раши</link> ногтем». Раби Акива говорит: «Чтобы их можно было взять щипчиками<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52b:Чтобы их можно было взять щипчиками">Раши</link>».</p-ai>
+    </header>
+    <header type="mishna" level="1" name="13">
+      <p-ai id="mishna-niddah-6-13-1">Видящая пятно — её счёт нарушен<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52b:Её счёт нарушен">Раши</link>, и она опасается зива<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52b:И опасается зива">Раши</link>, — слова раби Меира. А мудрецы говорят: «В пятнах нет [опасения] зива».</p-ai>
+    </header>
   </header>
 </content>
