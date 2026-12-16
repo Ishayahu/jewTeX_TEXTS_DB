@@ -1,0 +1,24 @@
+<?xml version="1.0" standalone="yes"?>
+<content>
+  <header level="0" type="siman" name="319" verbouse_name="Законы борера в шаббат. 17 параграфов" text_link="https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_שיט">
+    <header level="1" type="seif" name="1">
+      <sha>
+        <p-ai>Тот, кто отбирает пищу из отходов, или [тот, у кого] перед ним были два вида пищи и он отделяет один вид от другого, — если [делает это] ситом или решетом<link upper="upper" author="kagan_yisrael_meir" book="mishnah_berurah" siman="319" siman_katan="1">МБ-1</link>, подлежит ответственности. Если [делает это] каноном или тамхуем<link upper="upper" author="kagan_yisrael_meir" book="mishnah_berurah" siman="319" siman_katan="2">МБ-2</link>, освобождён [от ответственности], но [делать это] запрещено. Если же отделил рукой<link upper="upper" author="kagan_yisrael_meir" book="mishnah_berurah" siman="319" siman_katan="3">МБ-3</link>, чтобы съесть сразу, — разрешено.</p-ai>
+      </sha>
+      <ramo>
+        <p-ai>И всё, что он отбирает для той трапезы<link upper="upper" author="kagan_yisrael_meir" book="mishnah_berurah" siman="319" siman_katan="5">МБ-5</link>, за которую садится сразу<link upper="upper" author="kagan_yisrael_meir" book="mishnah_berurah" siman="319" siman_katan="4">МБ-4</link>, считается [отобранным] сразу («Магид Мишне», гл. 8, рабейну Йерухам, разд. 12, ч. 8, «Бейт Йосеф», «Тур» и Рош). И даже если с ним едят другие<link upper="upper" author="kagan_yisrael_meir" book="mishnah_berurah" siman="319" siman_katan="6">МБ-6</link>, разрешено (Тосафот, гл. «Клаль гадоль»). Поэтому разрешено отбирать зелень<link upper="upper" author="kagan_yisrael_meir" book="mishnah_berurah" siman="319" siman_katan="7">МБ-7</link>, которую называют салатом, из её заплесневелых листьев<link upper="upper" author="kagan_yisrael_meir" book="mishnah_berurah" siman="319" siman_katan="8">МБ-8</link>, [в количестве] всего, что нужно съесть за этой трапезой («Бейт Йосеф», симан 321).</p-ai>
+      </ramo>
+    </header>
+    <header level="1" type="seif" name="3">
+      <sha>
+        <p-ai>Если перед ним были два смешанных вида пищи, он отделяет один от другого и оставляет [второй]<link upper="upper" author="gombiner_abraham_abele" book="magen_avraham_on_shulchan_aruch_orach_chayim" siman="319" siman_katan="4">МА-4</link>, чтобы съесть сразу.</p-ai>
+      </sha>
+      <ramo>
+        <p-ai>Два вида рыбы считаются двумя видами пищи, и запрещено отделять один от другого, кроме как рукой, чтобы съесть их сразу, хотя куски крупные и каждый различим сам по себе. Но если это один вид, хотя он и отбирает крупные куски из мелких, это не называется борером<link upper="upper" author="gombiner_abraham_abele" book="magen_avraham_on_shulchan_aruch_orach_chayim" siman="319" siman_katan="5">МА-5</link> <link upper="upper" author="david_halevi_segal" book="taz_al_shulchan_aruch_orach_chayim" siman="319" siman_katan="2">Таз-2</link>. И даже если было два вида и он отбирает из обоих вместе крупные [куски] из мелких или наоборот, это разрешено, поскольку он не отделяет один вид от другого («Трумат а-Дешен», симан 57).</p-ai>
+      </ramo>
+      <sha>
+        <p-ai>А если отобрал и оставил на потом, даже на тот же день, например отобрал утром, чтобы съесть под вечер<link upper="upper" author="gombiner_abraham_abele" book="magen_avraham_on_shulchan_aruch_orach_chayim" siman="319" siman_katan="6">МА-6</link>, — подлежит ответственности.</p-ai>
+      </sha>
+    </header>
+  </header>
+</content>
