@@ -1,0 +1,13 @@
+<?xml version="1.0" standalone="yes"?>
+<content>
+  <header level="0" type="siman" name="671" verbouse_name="Порядок зажигания ханукальных светильников и место их установки" text_link="https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תרעא">
+    <header level="1" type="seif" name="2" text_link="https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תרעא_ב">
+      <sha>
+        <p-ai>Сколько светильников зажигают? В первую ночь зажигает один, а затем каждую ночь прибавляет по одному, пока в последнюю ночь их не станет восемь. Даже если живущих в доме много, больше не зажигают<link upper="upper" author="tosafot" book="tosafot_al_shabbat" chapter="2" siman_katan="21b:Исполняющие с наибольшим украшением">Тосафот</link>.</p-ai>
+      </sha>
+      <ramo>
+        <p-ai>А есть говорящие<link upper="upper" author="elija_ben_solomon_zalman" book="comments_on_orach_chayim" siman="671" siman_katan="4">Гра-4</link>, что каждый из живущих в доме зажигает [сам] (Рамбам<link upper="upper" author="moses_ben_maimon" book="mishneh_torah_zmanim_megillah_vchanukah" chapter="4" siman="1">Мишне Тора</link>). И таков распространённый обычай. Следует остерегаться, чтобы каждый ставил свои светильники в отдельном месте, дабы было заметно, сколько светильников зажигают (Маара из Праги).</p-ai>
+      </ramo>
+    </header>
+  </header>
+</content>
