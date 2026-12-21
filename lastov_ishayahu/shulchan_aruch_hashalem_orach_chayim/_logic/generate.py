@@ -1,5 +1,6 @@
 """Generate research coverage and SVG from explicit rules; no halachic inference."""
 import json
+import hashlib
 import subprocess
 from pathlib import Path
 from collections import Counter
@@ -60,17 +61,46 @@ def proof_closure(ids, nodes):
         walk(ident)
     return sorted(seen)
 
+def review_graph(model, nodes):
+    """Approval is bound to the exact rule, criteria and transitive dependencies."""
+    approvals = model.get("reviews", {})
+    fingerprints, states = {}, {}
+    def visit(ident):
+        if ident in fingerprints:
+            return fingerprints[ident]
+        n = nodes[ident]
+        payload = {"node": n, "criteria": model["criteria"], "authority": model["authority"],
+                   "dependencies": [visit(d) for d in n.get("depends_on", [])]}
+        digest = hashlib.sha256(json.dumps(payload, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+        fingerprints[ident] = digest
+        review = approvals.get(ident, {})
+        state = review.get("status", "draft")
+        if state not in ("draft", "approved", "work_needed", "rejected"):
+            raise ValueError("Invalid review status: " + ident)
+        if state == "approved":
+            if review.get("fingerprint") != digest or any(states[d] != "approved" for d in n.get("depends_on", [])):
+                state = "stale"
+            elif not review.get("reviewer") or not review.get("confirmation"):
+                raise ValueError("Approval requires reviewer and confirmation: " + ident)
+        states[ident] = state
+        return digest
+    for ident in nodes:
+        visit(ident)
+    return fingerprints, states
+
 def evaluate(model):
     nodes, valid = proof_graph(model)
+    fingerprints, reviews = review_graph(model, nodes)
     rows = []
     for case in enumerate_cases(model["criteria"]):
-        exclusions = [c for c in model["constraints"] if matches(case, c["conditions"]) and valid[c["id"]] and c.get("scope") == "universal"]
+        exclusions = [c for c in model["constraints"] if matches(case, c["conditions"]) and valid[c["id"]] and reviews[c["id"]] == "approved" and c.get("scope") == "universal"]
         excluded = bool(exclusions)
         hits = [r for r in model["rules"] if matches(case, r["conditions"])]
-        confirmed = [r for r in hits if valid[r["id"]] and r.get("scope") == "universal"]
+        pending_constraints = [c for c in model["constraints"] if matches(case, c["conditions"])]
+        confirmed = [r for r in hits if valid[r["id"]] and reviews[r["id"]] == "approved" and r.get("scope") == "universal"]
         results = {r["result"] for r in confirmed}
-        status = ("conflict" if excluded and results else "inapplicable" if excluded else "conflict" if len(results)>1 else "confirmed" if results else "partial" if hits else "unknown")
-        rows.append({"case":case,"status":status,"results":sorted(results),"rules":[r["id"] for r in hits], "applied":[r["id"] for r in confirmed+exclusions], "proof":proof_closure([r["id"] for r in confirmed+exclusions], nodes)})
+        status = ("conflict" if excluded and results else "inapplicable" if excluded else "conflict" if len(results)>1 else "confirmed" if results else "partial" if hits or pending_constraints else "unknown")
+        rows.append({"case":case,"status":status,"results":sorted(results),"rules":[r["id"] for r in hits+pending_constraints], "applied":[r["id"] for r in confirmed+exclusions], "proof":proof_closure([r["id"] for r in confirmed+exclusions], nodes)})
     return rows
 
 def generate(model):
@@ -130,7 +160,21 @@ def generate(model):
     output.parent.mkdir(exist_ok=True)
     subprocess.run(["dot","-Tsvg","-o",str(output)],input="\n".join(dot),text=True,check=True)
     report = ROOT / (model["id"]+".coverage.json")
-    report.write_text(json.dumps({"counts":dict(counts),"cases":rows,"proof_nodes":proof_graph(model)[0],"proof_validity":proof_graph(model)[1]},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    nodes, validity = proof_graph(model)
+    fingerprints, reviews = review_graph(model, nodes)
+    previous = json.loads(report.read_text(encoding="utf-8")) if report.exists() else {}
+    old = previous.get("fingerprints", {})
+    changes = {"added": sorted(fingerprints.keys()-old.keys()),
+               "removed": sorted(old.keys()-fingerprints.keys()),
+               "modified": sorted(k for k in fingerprints.keys() & old.keys() if fingerprints[k]!=old[k]),
+               "review_changed": sorted(k for k in reviews if reviews[k]!=previous.get("reviews", {}).get(k)),
+               "previous_counts": previous.get("counts", {}), "current_counts": dict(counts)}
+    old_cases = {json.dumps(r["case"], sort_keys=True): r for r in previous.get("cases", [])}
+    changes["changed_cases"] = [{"before":old_cases.get(json.dumps(r["case"],sort_keys=True)), "after":r}
+                                for r in rows if old_cases.get(json.dumps(r["case"],sort_keys=True)) != r]
+    report.write_text(json.dumps({"counts":dict(counts),"cases":rows,"proof_nodes":nodes,
+                                  "proof_validity":validity,"fingerprints":fingerprints,
+                                  "reviews":reviews,"changes":changes},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(model["id"],dict(counts))
     return counts["conflict"]
 
