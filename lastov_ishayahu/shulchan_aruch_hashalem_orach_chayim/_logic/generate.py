@@ -260,8 +260,6 @@ def generate(model):
     dot[:] = [line for line in lines if not line.startswith("n") or line.startswith("node ") or line.split(" ", 1)[0] in reachable]
     reductions[:] = saved_reductions
     unresolved_skips[:] = saved_skips
-    dot.append('start [label="Начало",shape=oval];')
-    dot.append("start -> "+root+";")
     dot.append('legend [shape=note,label='+q("Общие ветви отражают одинаковые практические выводы.\nКомбинаций: "+str(len(rows)))+'];')
     dot.append("}")
     output.parent.mkdir(exist_ok=True)
