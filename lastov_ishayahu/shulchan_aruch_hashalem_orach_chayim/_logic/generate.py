@@ -21,8 +21,8 @@ def enumerate_cases(criteria):
 def proof_graph(model):
     """Validate explicit provenance; never infer halachic entailment."""
     nodes = {}
-    for kind in ("rules", "constraints"):
-        for entry in model[kind]:
+    for kind in ("rules", "constraints", "statements"):
+        for entry in model.get(kind, []):
             ident = entry["id"]
             if ident in nodes:
                 raise ValueError("Duplicate proof ID: " + ident)
@@ -69,7 +69,7 @@ def review_graph(model, nodes):
         if ident in fingerprints:
             return fingerprints[ident]
         n = nodes[ident]
-        payload = {"node": n, "criteria": model["criteria"], "authority": model["authority"],
+        payload = {"node": n, "criteria": model["criteria"], "authority": model["authority"], "opinions": model.get("opinions", {}), "adopted_opinion": model.get("adopted_opinion"),
                    "dependencies": [visit(d) for d in n.get("depends_on", [])]}
         digest = hashlib.sha256(json.dumps(payload, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
         fingerprints[ident] = digest
@@ -91,16 +91,54 @@ def review_graph(model, nodes):
 def evaluate(model):
     nodes, valid = proof_graph(model)
     fingerprints, reviews = review_graph(model, nodes)
+    opinions = model.get("opinions", {})
+    policy = model.get("adopted_opinion")
+    if opinions:
+        for rule in model["rules"]:
+            if rule.get("opinion") not in opinions:
+                raise ValueError("Unknown opinion: " + rule["id"])
+        if policy and (policy["opinion"] not in opinions or policy["statement"] not in nodes
+                       or nodes[policy["statement"]]["kind"] != "statements"):
+            raise ValueError("Invalid adopted opinion")
+    def approved(r):
+        return valid[r["id"]] and reviews[r["id"]] == "approved"
+    def outcome(hits):
+        accepted = [r for r in hits if approved(r)]
+        full = [r for r in accepted if r.get("scope") == "universal"]
+        results = sorted({r["result"] for r in full})
+        return {"status": "conflict" if len(results)>1 else "confirmed" if results else "partial" if hits else "unknown",
+                "results": results, "rules": [r["id"] for r in hits],
+                "candidates": [{"id":r["id"],"result":r["result"],"scope":r.get("scope"),
+                                "review":reviews[r["id"]]} for r in hits if reviews[r["id"]] != "rejected"],
+                "approved_scoped": [r["id"] for r in accepted if r.get("scope") != "universal"],
+                "applied": [r["id"] for r in full],
+                "proof": proof_closure([r["id"] for r in accepted], nodes)}
     rows = []
     for case in enumerate_cases(model["criteria"]):
-        exclusions = [c for c in model["constraints"] if matches(case, c["conditions"]) and valid[c["id"]] and reviews[c["id"]] == "approved" and c.get("scope") == "universal"]
-        excluded = bool(exclusions)
-        hits = [r for r in model["rules"] if matches(case, r["conditions"])]
-        pending_constraints = [c for c in model["constraints"] if matches(case, c["conditions"])]
-        confirmed = [r for r in hits if valid[r["id"]] and reviews[r["id"]] == "approved" and r.get("scope") == "universal"]
-        results = {r["result"] for r in confirmed}
-        status = ("conflict" if excluded and results else "inapplicable" if excluded else "conflict" if len(results)>1 else "confirmed" if results else "partial" if hits or pending_constraints else "unknown")
-        rows.append({"case":case,"status":status,"results":sorted(results),"rules":[r["id"] for r in hits+pending_constraints], "applied":[r["id"] for r in confirmed+exclusions], "proof":proof_closure([r["id"] for r in confirmed+exclusions], nodes)})
+        exclusions = [c for c in model["constraints"] if matches(case, c["conditions"]) and approved(c) and c.get("scope") == "universal"]
+        hits = [r for r in model["rules"] if matches(case, r["conditions"]) and reviews[r["id"]] != "rejected"]
+        pending = [c for c in model["constraints"] if matches(case, c["conditions"]) and reviews[c["id"]] != "rejected"]
+        layers = {k: outcome([r for r in hits if r["opinion"] == k]) for k in opinions}
+        chosen = None
+        if opinions:
+            if policy and approved(nodes[policy["statement"]]):
+                chosen = policy["opinion"]
+            effective = layers[chosen] if chosen else outcome([])
+        else:
+            effective = outcome(hits)
+        results = effective["results"]
+        applied = effective["applied"] + [r["id"] for r in exclusions]
+        if chosen and effective["applied"]:
+            applied.append(policy["statement"])
+        status = ("conflict" if exclusions and results else "inapplicable" if exclusions else
+                  "conflict" if effective["status"] == "conflict" else "confirmed" if results else
+                  "partial" if hits or pending else "unknown")
+        row = {"case":case,"status":status,"results":results,"rules":[r["id"] for r in hits+pending],
+               "applied":applied,"proof":proof_closure(applied,nodes)}
+        if opinions:
+            row["opinions"] = layers
+            row["adopted_opinion"] = chosen
+        rows.append(row)
     return rows
 
 def generate(model):
@@ -131,7 +169,7 @@ def generate(model):
     def build(group, depth):
         if depth == len(model["criteria"]):
             row = group[0]
-            key = ("terminal", row["status"], tuple(row["results"]), tuple(sorted(row["rules"])), tuple(sorted(row["applied"])), tuple(row["proof"]))
+            key = ("terminal", row["status"], tuple(row["results"]), tuple(sorted(row["rules"])), tuple(sorted(row["applied"])), tuple(row["proof"]), json.dumps(row.get("opinions", {}), sort_keys=True), row.get("adopted_opinion"))
             label = states[row["status"]]
             if row["results"]:
                 label += "\\n"+", ".join(row["results"])
@@ -174,9 +212,9 @@ def generate(model):
                                 for r in rows if old_cases.get(json.dumps(r["case"],sort_keys=True)) != r]
     report.write_text(json.dumps({"counts":dict(counts),"cases":rows,"proof_nodes":nodes,
                                   "proof_validity":validity,"fingerprints":fingerprints,
-                                  "reviews":reviews,"changes":changes},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+                                  "reviews":reviews,"opinions":model.get("opinions", {}), "adopted_opinion":model.get("adopted_opinion"), "changes":changes},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(model["id"],dict(counts))
-    return counts["conflict"]
+    return counts["conflict"] + sum(layer["status"] == "conflict" for row in rows for layer in row.get("opinions", {}).values())
 
 if __name__ == "__main__":
     conflicts = 0
