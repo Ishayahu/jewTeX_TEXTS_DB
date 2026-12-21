@@ -15,7 +15,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -29,7 +31,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -43,7 +47,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -57,7 +63,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -71,7 +79,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -85,7 +95,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -99,7 +111,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -113,7 +127,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -127,7 +143,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -141,7 +159,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -155,7 +175,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -169,7 +191,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -183,7 +207,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -197,7 +223,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -211,7 +239,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -225,7 +255,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -239,7 +271,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -253,7 +287,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -267,7 +303,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -281,7 +319,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -295,7 +335,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -309,7 +351,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -323,7 +367,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -337,7 +383,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -351,7 +399,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -365,7 +415,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -379,7 +431,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -393,7 +447,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -407,7 +463,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -421,7 +479,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -435,7 +495,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -449,7 +511,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -463,7 +527,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -477,7 +543,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -491,7 +559,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -505,7 +575,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -519,7 +591,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -533,7 +607,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -547,7 +623,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -561,7 +639,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -575,7 +655,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -589,7 +671,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -603,7 +687,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -617,7 +703,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -631,7 +719,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -645,7 +735,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -659,7 +751,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -673,7 +767,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -687,7 +783,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -701,7 +799,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -715,7 +815,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -729,7 +831,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -743,7 +847,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -757,7 +863,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -771,7 +879,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -785,7 +895,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -799,7 +911,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -813,7 +927,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -827,7 +943,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -841,7 +959,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -855,7 +975,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -869,7 +991,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -883,7 +1007,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -897,7 +1023,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -911,7 +1039,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -925,7 +1055,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -939,7 +1071,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -953,7 +1087,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -967,7 +1103,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -981,7 +1119,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -995,7 +1135,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1009,7 +1151,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1023,7 +1167,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1037,7 +1183,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1051,7 +1199,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1065,7 +1215,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1079,7 +1231,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1093,7 +1247,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1107,7 +1263,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1121,7 +1279,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1135,7 +1295,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1149,7 +1311,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1163,7 +1327,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1177,7 +1343,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1191,7 +1359,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1205,7 +1375,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1219,7 +1391,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1233,7 +1407,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1247,7 +1423,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1261,7 +1439,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1275,7 +1455,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1289,7 +1471,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1303,7 +1487,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1317,7 +1503,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1331,7 +1519,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1345,7 +1535,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1359,7 +1551,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1373,7 +1567,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1387,7 +1583,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1401,7 +1599,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1415,7 +1615,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1429,7 +1631,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1443,7 +1647,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1457,7 +1663,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1471,7 +1679,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1485,7 +1695,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1499,7 +1711,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1513,7 +1727,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1527,7 +1743,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1541,7 +1759,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1555,7 +1775,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1569,7 +1791,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1583,7 +1807,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1597,7 +1823,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1611,7 +1839,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1625,7 +1855,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1639,7 +1871,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1653,7 +1887,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1667,7 +1903,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1681,7 +1919,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1695,7 +1935,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1709,7 +1951,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1723,7 +1967,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1737,7 +1983,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1751,7 +1999,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1765,7 +2015,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1779,7 +2031,9 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     },
     {
       "case": {
@@ -1793,7 +2047,11 @@
       },
       "status": "unknown",
       "results": [],
-      "rules": []
+      "rules": [],
+      "applied": [],
+      "proof": []
     }
-  ]
+  ],
+  "proof_nodes": {},
+  "proof_validity": {}
 }
