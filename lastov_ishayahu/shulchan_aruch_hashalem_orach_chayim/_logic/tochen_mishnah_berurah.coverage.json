@@ -2053,5 +2053,20 @@
     }
   ],
   "proof_nodes": {},
-  "proof_validity": {}
+  "proof_validity": {},
+  "fingerprints": {},
+  "reviews": {},
+  "changes": {
+    "added": [],
+    "removed": [],
+    "modified": [],
+    "review_changed": [],
+    "previous_counts": {
+      "unknown": 128
+    },
+    "current_counts": {
+      "unknown": 128
+    },
+    "changed_cases": []
+  }
 }
