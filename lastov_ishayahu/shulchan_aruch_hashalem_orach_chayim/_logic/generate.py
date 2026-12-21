@@ -37,25 +37,50 @@ def generate(model):
     def q(s):
         return json.dumps(str(s), ensure_ascii=False)
     dot = ["digraph G {", 'graph [rankdir=TB, label='+q(model["title"]+" — "+model["authority"])+', labelloc=t];', 'node [shape=box,fontname="DejaVu Sans"];', 'edge [fontname="DejaVu Sans"];']
-    # Each prefix is a distinct path; terminal states preserve complete coverage.
-    seen = set()
-    for row in rows:
-        parent = "root"
-        dot.append('root [label="Начало"];') if not seen else None
-        prefix = []
-        for c in model["criteria"]:
-            v = row["case"][c["id"]]
-            if v is None:
-                continue
-            prefix.append(v)
-            node = "n_"+"_".join(prefix)
-            if node not in seen:
-                seen.add(node)
-                dot.append(node+" [label="+q(c["label"]+"\n"+v)+"];")
-                dot.append(parent+" -> "+node+";")
-            parent = node
-        color = {"confirmed":"green","conflict":"red","partial":"orange","unknown":"gray","inapplicable":"gray"}[row["status"]]
-        dot.append(parent+" [color="+color+",xlabel="+q(row["status"]+(" / "+", ".join(row["results"]) if row["results"] else ""))+"];")
+    # Intern identical suffixes, including evidence IDs and epistemic status.
+    # Shared unknown suffixes mean identical research state, not equal law.
+    labels = {"yes":"Да","no":"Нет","fine":"Мелко","coarse":"Крупно",
+              "major":"Сильное ухудшение","taste":"Потеря вкуса","none":"Нет ухудшения"}
+    states = {"confirmed":"Подтверждено","conflict":"Противоречие",
+              "partial":"Частично исследовано","unknown":"Не исследовано",
+              "inapplicable":"Неприменимо"}
+    colors = {"confirmed":"green","conflict":"red","partial":"orange",
+              "unknown":"gray","inapplicable":"gray"}
+    intern = {}
+    def node(key, attrs):
+        if key not in intern:
+            name = "n"+str(len(intern))
+            intern[key] = name
+            dot.append(name+" ["+attrs+"];")
+        return intern[key]
+    def build(group, depth):
+        if depth == len(model["criteria"]):
+            row = group[0]
+            key = ("terminal", row["status"], tuple(row["results"]), tuple(sorted(row["rules"])))
+            label = states[row["status"]]
+            if row["results"]:
+                label += "\\n"+", ".join(row["results"])
+            if row["rules"]:
+                label += "\\n"+", ".join(sorted(row["rules"]))
+            return node(key, "label="+q(label.replace("\\n","\n"))+",color="+colors[row["status"]])
+        c = model["criteria"][depth]
+        buckets = {}
+        for row in group:
+            buckets.setdefault(row["case"][c["id"]], []).append(row)
+        if list(buckets) == [None]:
+            return build(group, depth+1)
+        edges = tuple((v, build(g, depth+1)) for v,g in buckets.items())
+        key = ("decision", c["id"], edges)
+        fresh = key not in intern
+        name = node(key, "shape=diamond,label="+q(c["label"]))
+        if fresh:
+            for v,target in edges:
+                dot.append(name+" -> "+target+" [label="+q(labels.get(v,v)) +"];")
+        return name
+    root = build(rows, 0)
+    dot.append('start [label="Начало",shape=oval];')
+    dot.append("start -> "+root+";")
+    dot.append('legend [shape=note,label='+q("Общие ветви отражают одинаковое состояние исследования, а не доказанное равенство законов.\\nКомбинаций: "+str(len(rows)))+'];')
     dot.append("}")
     output.parent.mkdir(exist_ok=True)
     subprocess.run(["dot","-Tsvg","-o",str(output)],input="\n".join(dot),text=True,check=True)
