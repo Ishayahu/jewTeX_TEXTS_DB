@@ -2057,6 +2057,8066 @@
   "fingerprints": {},
   "reviews": {},
   "reductions": [],
+  "unresolved_skips": [
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "ground",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "ground",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "fine",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "ground",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "ground",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "fine",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "tool_days",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "ground",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "ground",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "fine",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "ground",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "known",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "loss",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "previous",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "ground",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "fine",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "tool_days",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    },
+    {
+      "criterion": "product_days",
+      "target": "n0",
+      "cases": [
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "yes",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "yes",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "fine",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "yes",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "yes",
+          "loss": "none",
+          "known": "no"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "major",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "taste",
+          "known": null
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "yes"
+        },
+        {
+          "product_days": "no",
+          "tool_days": "no",
+          "fine": "coarse",
+          "ground": "no",
+          "previous": "no",
+          "loss": "none",
+          "known": "no"
+        }
+      ]
+    }
+  ],
   "optimized_order": [
     "product_days",
     "tool_days",
@@ -2066,7 +10126,7 @@
     "loss",
     "known"
   ],
-  "reachable_nodes": 8,
+  "reachable_nodes": 1,
   "opinions": {},
   "adopted_opinion": null,
   "changes": {
