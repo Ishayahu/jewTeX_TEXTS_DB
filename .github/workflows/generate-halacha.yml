@@ -17,6 +17,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update && sudo apt-get install -y graphviz fonts-dejavu-core
+      - name: Test research model
+        run: python3 -m unittest discover -s lastov_ishayahu/shulchan_aruch_hashalem_orach_chayim/_logic/ -p 'test_*.py'
       - name: Generate diagrams and coverage
         run: python3 lastov_ishayahu/shulchan_aruch_hashalem_orach_chayim/_logic/generate.py
       - name: Commit generated files
