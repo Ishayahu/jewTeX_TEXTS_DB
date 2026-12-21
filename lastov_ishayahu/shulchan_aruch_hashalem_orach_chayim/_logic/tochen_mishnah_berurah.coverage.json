@@ -2056,6 +2056,8 @@
   "proof_validity": {},
   "fingerprints": {},
   "reviews": {},
+  "opinions": {},
+  "adopted_opinion": null,
   "changes": {
     "added": [],
     "removed": [],
