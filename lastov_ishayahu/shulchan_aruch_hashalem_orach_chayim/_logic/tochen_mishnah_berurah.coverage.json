@@ -10127,6 +10127,7 @@
     "known"
   ],
   "reachable_nodes": 1,
+  "repeated_questions": 0,
   "opinions": {},
   "adopted_opinion": null,
   "changes": {

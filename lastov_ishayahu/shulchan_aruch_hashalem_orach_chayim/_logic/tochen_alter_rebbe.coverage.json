@@ -13786,6 +13786,7 @@
     "ground"
   ],
   "reachable_nodes": 22,
+  "repeated_questions": 5,
   "opinions": {
     "first": {
       "label": "Первое мнение",
@@ -13804,10 +13805,7 @@
     "added": [],
     "removed": [],
     "modified": [],
-    "review_changed": [
-      "AR-010",
-      "AR-17"
-    ],
+    "review_changed": [],
     "previous_counts": {
       "partial": 128
     },
