@@ -164,6 +164,7 @@ def generate(model):
     nodes, validity = proof_graph(model)
     fingerprints, reviews = review_graph(model, nodes)
     reductions = []
+    unresolved_skips = []
     output = (BOOK / model["output"]).resolve()
     if output.parent != BOOK / "illustrations" or output.suffix != ".svg":
         raise ValueError("Invalid output path")
@@ -228,6 +229,8 @@ def generate(model):
                 reductions.append({"criterion": c["id"], "proof": proof_closure(proofs, nodes),
                                    "cases": [r["case"] for r in group]})
                 return edges[0][1]
+            unresolved_skips.append({"criterion": c["id"], "target": edges[0][1], "cases": [r["case"] for r in group]})
+            return edges[0][1]
         key = ("decision", c["id"], edges)
         fresh = key not in intern
         name = node(key, "shape=diamond,label="+q(c["label"]))
@@ -243,6 +246,7 @@ def generate(model):
             continue
         intern.clear()
         reductions.clear()
+        unresolved_skips.clear()
         dot[:] = header
         root = build(rows, 0)
         reachable = {root}
@@ -257,12 +261,21 @@ def generate(model):
                 if target not in reachable:
                     reachable.add(target)
                     stack.append(target)
-        score = (len(reachable), -len(reductions))
+        score = (len(reachable), sum(len(x['cases']) for x in unresolved_skips), -len(reductions))
         if best is None or score < best[0]:
-            best = (score, list(order), root, dot[:], reductions[:], reachable)
-    score, order, root, lines, saved_reductions, reachable = best
+            best = (score, list(order), root, dot[:], reductions[:], reachable, unresolved_skips[:])
+    score, order, root, lines, saved_reductions, reachable, saved_skips = best
     dot[:] = [line for line in lines if not line.startswith("n") or line.startswith("node ") or line.split(" ", 1)[0] in reachable]
     reductions[:] = saved_reductions
+    unresolved_skips[:] = saved_skips
+    annotations = {}
+    for item in unresolved_skips:
+        if item['target'] in reachable:
+            annotations.setdefault(item['target'], set()).add(item['criterion'])
+    for i, (target, ids) in enumerate(sorted(annotations.items())):
+        label = 'Влияние не установлено:\n' + '\n'.join(c['label'] for c in order if c['id'] in ids)
+        dot.append('note'+str(i)+' [shape=note,style=dashed,label='+q(label)+'];')
+        dot.append('note'+str(i)+' -> '+target+' [style=dashed,arrowhead=none,constraint=false];')
     dot.append('start [label="Начало",shape=oval];')
     dot.append("start -> "+root+";")
     dot.append('legend [shape=note,label='+q("Общие ветви отражают одинаковое состояние исследования, а не доказанное равенство законов.\\nКомбинаций: "+str(len(rows)))+'];')
@@ -282,7 +295,7 @@ def generate(model):
                                 for r in rows if old_cases.get(json.dumps(r["case"],sort_keys=True)) != r]
     report.write_text(json.dumps({"counts":dict(counts),"cases":rows,"proof_nodes":nodes,
                                   "proof_validity":validity,"fingerprints":fingerprints,
-                                  "reviews":reviews,"reductions":reductions,"optimized_order":[c["id"] for c in order],"reachable_nodes":score[0],"opinions":model.get("opinions", {}), "adopted_opinion":model.get("adopted_opinion"), "changes":changes},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+                                  "reviews":reviews,"reductions":reductions,"unresolved_skips":unresolved_skips,"optimized_order":[c["id"] for c in order],"reachable_nodes":score[0],"opinions":model.get("opinions", {}), "adopted_opinion":model.get("adopted_opinion"), "changes":changes},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(model["id"],dict(counts))
     return counts["conflict"] + sum(layer["status"] == "conflict" for row in rows for layer in row.get("opinions", {}).values())
 
