@@ -1,6 +1,6 @@
 {
   "id": "tochen_principles",
-  "canonical": "_research/judaism_principles.json",
+  "canonical": ".meta/research/judaism_principles.json",
   "question_ids": [
     "PQ-001"
   ]
