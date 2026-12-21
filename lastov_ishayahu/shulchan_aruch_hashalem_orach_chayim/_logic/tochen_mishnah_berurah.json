@@ -1,0 +1,74 @@
+{
+  "id": "tochen_mishnah_berurah",
+  "title": "Измельчение в йом-тов",
+  "authority": "Мишна Брура",
+  "output": "illustrations/tochen_mishnah_berurah.svg",
+  "criteria": [
+    {
+      "id": "product_days",
+      "label": "Продукт обычно измельчают на несколько дней?",
+      "values": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "tool_days",
+      "label": "Инструмент обычно используют на несколько дней?",
+      "values": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "fine",
+      "label": "Степень измельчения (возможно, перенести выше)",
+      "values": [
+        "fine",
+        "coarse"
+      ]
+    },
+    {
+      "id": "ground",
+      "label": "Растёт из земли?",
+      "values": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "previous",
+      "label": "Уже измельчался?",
+      "values": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "loss",
+      "label": "Последствия предварительного измельчения",
+      "values": [
+        "major",
+        "taste",
+        "none"
+      ]
+    },
+    {
+      "id": "known",
+      "label": "Необходимость известна заранее?",
+      "values": [
+        "yes",
+        "no"
+      ],
+      "when": {
+        "loss": "none"
+      }
+    }
+  ],
+  "rules": [],
+  "constraints": [],
+  "open_questions": [
+    "Степень измельчения как критерий טחינה גמורה",
+    "Область применимости критерия known"
+  ]
+}
