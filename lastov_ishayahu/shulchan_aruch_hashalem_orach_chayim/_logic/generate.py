@@ -261,21 +261,17 @@ def generate(model):
                 if target not in reachable:
                     reachable.add(target)
                     stack.append(target)
-        score = (len(reachable), sum(len(x['cases']) for x in unresolved_skips), -len(reductions))
+        # Prefer fewer repeated question labels, then fewer questions per case.
+        decision_ids = {name: key[1] for key, name in intern.items()
+                        if key[0] == "decision" and name in reachable}
+        repeated = len(decision_ids) - len(set(decision_ids.values()))
+        score = (repeated, len(reachable), sum(len(x['cases']) for x in unresolved_skips), -len(reductions))
         if best is None or score < best[0]:
             best = (score, list(order), root, dot[:], reductions[:], reachable, unresolved_skips[:])
     score, order, root, lines, saved_reductions, reachable, saved_skips = best
     dot[:] = [line for line in lines if not line.startswith("n") or line.startswith("node ") or line.split(" ", 1)[0] in reachable]
     reductions[:] = saved_reductions
     unresolved_skips[:] = saved_skips
-    annotations = {}
-    for item in unresolved_skips:
-        if item['target'] in reachable:
-            annotations.setdefault(item['target'], set()).add(item['criterion'])
-    for i, (target, ids) in enumerate(sorted(annotations.items())):
-        label = 'Влияние не установлено:\n' + '\n'.join(c['label'] for c in order if c['id'] in ids)
-        dot.append('note'+str(i)+' [shape=note,style=dashed,label='+q(label)+'];')
-        dot.append('note'+str(i)+' -> '+target+' [style=dashed,arrowhead=none,constraint=false];')
     dot.append('start [label="Начало",shape=oval];')
     dot.append("start -> "+root+";")
     dot.append('legend [shape=note,label='+q("Общие ветви отражают одинаковое состояние исследования, а не доказанное равенство законов.\\nКомбинаций: "+str(len(rows)))+'];')
@@ -295,7 +291,7 @@ def generate(model):
                                 for r in rows if old_cases.get(json.dumps(r["case"],sort_keys=True)) != r]
     report.write_text(json.dumps({"counts":dict(counts),"cases":rows,"proof_nodes":nodes,
                                   "proof_validity":validity,"fingerprints":fingerprints,
-                                  "reviews":reviews,"reductions":reductions,"unresolved_skips":unresolved_skips,"optimized_order":[c["id"] for c in order],"reachable_nodes":score[0],"opinions":model.get("opinions", {}), "adopted_opinion":model.get("adopted_opinion"), "changes":changes},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+                                  "reviews":reviews,"reductions":reductions,"unresolved_skips":unresolved_skips,"optimized_order":[c["id"] for c in order],"reachable_nodes":len(reachable),"repeated_questions":score[0],"opinions":model.get("opinions", {}), "adopted_opinion":model.get("adopted_opinion"), "changes":changes},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(model["id"],dict(counts))
     return counts["conflict"] + sum(layer["status"] == "conflict" for row in rows for layer in row.get("opinions", {}).values())
 
