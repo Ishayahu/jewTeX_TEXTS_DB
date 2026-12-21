@@ -189,6 +189,16 @@ def generate(model):
     def build(group, depth):
         if depth == len(model["criteria"]):
             row = group[0]
+            # A scoped practical conclusion can supersede the display of earlier
+            # opinion layers only with explicit approved independence evidence.
+            # The full opinion history remains in coverage.json.
+            practical = row.get("practical", [])
+            independent = {n.get("independent_criterion") for n in nodes.values()
+                           if n.get("scope") == "universal" and validity[n["id"]]
+                           and reviews[n["id"]] == "approved"
+                           and matches(row["case"], n.get("conditions", {}))}
+            if practical and {"loss", "known"} <= independent:
+                row = dict(row, opinions={}, rules=[], applied=[], proof=[], results=[])
             key = ("terminal", row["status"], tuple(row["results"]), tuple(sorted(row["rules"])), tuple(sorted(row["applied"])), tuple(row["proof"]), json.dumps(row.get("opinions", {}), sort_keys=True), row.get("adopted_opinion"), json.dumps(row.get("practical", []), sort_keys=True))
             label = states[row["status"]]
             if row["results"]:
