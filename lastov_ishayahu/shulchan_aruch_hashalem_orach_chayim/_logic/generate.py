@@ -1,3 +1,4 @@
+import textwrap
 """Generate research coverage and SVG from explicit rules; no halachic inference."""
 import json
 import hashlib
@@ -171,7 +172,7 @@ def generate(model):
     counts = Counter(r["status"] for r in rows)
     def q(s):
         return json.dumps(str(s), ensure_ascii=False)
-    dot = ["digraph G {", 'graph [rankdir=TB, label='+q(model["title"]+" — "+model["authority"])+', labelloc=t];', 'node [shape=box,fontname="DejaVu Sans"];', 'edge [fontname="DejaVu Sans"];']
+    dot = ["digraph G {", 'graph [rankdir=TB, nodesep=0.15, ranksep=0.32, label='+q(model["title"]+" — "+model["authority"])+', labelloc=t];', 'node [shape=box,fontname="DejaVu Sans",fontsize=11,margin="0.06,0.04"];', 'edge [fontname="DejaVu Sans",fontsize=10];']
     # Intern identical suffixes, including evidence IDs and epistemic status.
     # Shared unknown suffixes mean identical research state, not equal law.
     labels = {"yes":"Да","no":"Нет","fine":"Мелко","coarse":"Крупно",
@@ -195,13 +196,14 @@ def generate(model):
             status = row["status"]
             conflict = status == "conflict" or any(
                 layer["status"] == "conflict" for layer in row.get("opinions", {}).values())
-            key = ("terminal", status, conflict, practical, tuple(sorted(row["results"])))
+            display_status = "confirmed" if practical and not conflict else status
+            key = ("terminal", display_status, conflict, practical, tuple(sorted(row["results"])))
             label = "\n".join(practical or tuple(row["results"]) or ("Нет зарегистрированного вывода",))
             if conflict:
                 label = "Противоречие\n" + label
-            elif status != "confirmed":
+            elif not practical and status != "confirmed":
                 label += "\n(частично исследовано)"
-            return node(key, "label="+q(label)+",color="+colors["conflict" if conflict else status])
+            return node(key, "label="+q(label)+",color="+colors["conflict" if conflict else display_status])
         c = order[depth]
         buckets = {}
         for row in group:
@@ -219,7 +221,7 @@ def generate(model):
             return edges[0][1]
         key = ("decision", c["id"], edges)
         fresh = key not in intern
-        name = node(key, "shape=diamond,label="+q(c["label"]))
+        name = node(key, "shape=diamond,label="+q("\n".join(textwrap.wrap(c["label"], width=23))))
         if fresh:
             for v,target in edges:
                 dot.append(name+" -> "+target+" [label="+q(labels.get(v,v)) +"];")
@@ -260,7 +262,7 @@ def generate(model):
     unresolved_skips[:] = saved_skips
     dot.append('start [label="Начало",shape=oval];')
     dot.append("start -> "+root+";")
-    dot.append('legend [shape=note,label='+q("Общие ветви отражают одинаковое состояние исследования, а не доказанное равенство законов.\\nКомбинаций: "+str(len(rows)))+'];')
+    dot.append('legend [shape=note,label='+q("Общие ветви отражают одинаковые практические выводы.\nКомбинаций: "+str(len(rows)))+'];')
     dot.append("}")
     output.parent.mkdir(exist_ok=True)
     subprocess.run(["dot","-Tsvg","-o",str(output)],input="\n".join(dot),text=True,check=True)
