@@ -1,6 +1,10 @@
 name: Generate halacha research diagrams
 on:
   workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - 'lastov_ishayahu/shulchan_aruch_hashalem_orach_chayim/_logic/generate.request'
 permissions:
   contents: write
 concurrency:
