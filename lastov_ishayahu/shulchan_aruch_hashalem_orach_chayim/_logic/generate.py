@@ -191,31 +191,17 @@ def generate(model):
     def build(group, depth):
         if depth == len(order):
             row = group[0]
-            # A scoped practical conclusion can supersede the display of earlier
-            # opinion layers only with explicit approved independence evidence.
-            # The full opinion history remains in coverage.json.
-            practical = row.get("practical", [])
-            independent = {n.get("independent_criterion") for n in nodes.values()
-                           if n.get("scope") == "universal" and validity[n["id"]]
-                           and reviews[n["id"]] == "approved"
-                           and matches(row["case"], n.get("conditions", {}))}
-            if practical and {"loss", "known"} <= independent:
-                row = dict(row, opinions={}, rules=[], applied=[], proof=[], results=[])
-            key = ("terminal", row["status"], tuple(row["results"]), tuple(sorted(row["rules"])), tuple(sorted(row["applied"])), tuple(row["proof"]), json.dumps(row.get("opinions", {}), sort_keys=True), row.get("adopted_opinion"), json.dumps(row.get("practical", []), sort_keys=True))
-            label = states[row["status"]]
-            if row["results"]:
-                label += "\\n"+", ".join(row["results"])
-            if row.get("opinions"):
-                for opinion, layer in row["opinions"].items():
-                    candidates = layer["candidates"]
-                    if candidates:
-                        label += "\\n" + model["opinions"][opinion]["label"] + ": " + "; ".join(
-                            r["result"] + " [" + r["id"] + ", " + r["review"] + "]" for r in candidates)
-            elif row["rules"]:
-                label += "\\n"+", ".join(sorted(row["rules"]))
-            for p in row.get("practical", []):
-                label += "\\n" + p["result"] + " [" + p["id"] + "]"
-            return node(key, "label="+q(label.replace("\\n","\n"))+",color="+colors[row["status"]])
+            practical = tuple(sorted({p["result"] for p in row.get("practical", [])}))
+            status = row["status"]
+            conflict = status == "conflict" or any(
+                layer["status"] == "conflict" for layer in row.get("opinions", {}).values())
+            key = ("terminal", status, conflict, practical, tuple(sorted(row["results"])))
+            label = "\n".join(practical or tuple(row["results"]) or ("Нет зарегистрированного вывода",))
+            if conflict:
+                label = "Противоречие\n" + label
+            elif status != "confirmed":
+                label += "\n(частично исследовано)"
+            return node(key, "label="+q(label)+",color="+colors["conflict" if conflict else status])
         c = order[depth]
         buckets = {}
         for row in group:
@@ -265,7 +251,7 @@ def generate(model):
         decision_ids = {name: key[1] for key, name in intern.items()
                         if key[0] == "decision" and name in reachable}
         repeated = len(decision_ids) - len(set(decision_ids.values()))
-        score = (repeated, len(reachable), sum(len(x['cases']) for x in unresolved_skips), -len(reductions))
+        score = (len(reachable), repeated, sum(len(x['cases']) for x in unresolved_skips), -len(reductions))
         if best is None or score < best[0]:
             best = (score, list(order), root, dot[:], reductions[:], reachable, unresolved_skips[:])
     score, order, root, lines, saved_reductions, reachable, saved_skips = best
@@ -291,7 +277,7 @@ def generate(model):
                                 for r in rows if old_cases.get(json.dumps(r["case"],sort_keys=True)) != r]
     report.write_text(json.dumps({"counts":dict(counts),"cases":rows,"proof_nodes":nodes,
                                   "proof_validity":validity,"fingerprints":fingerprints,
-                                  "reviews":reviews,"reductions":reductions,"unresolved_skips":unresolved_skips,"optimized_order":[c["id"] for c in order],"reachable_nodes":len(reachable),"repeated_questions":score[0],"opinions":model.get("opinions", {}), "adopted_opinion":model.get("adopted_opinion"), "changes":changes},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+                                  "reviews":reviews,"reductions":reductions,"unresolved_skips":unresolved_skips,"optimized_order":[c["id"] for c in order],"reachable_nodes":len(reachable),"repeated_questions":score[1],"opinions":model.get("opinions", {}), "adopted_opinion":model.get("adopted_opinion"), "changes":changes},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(model["id"],dict(counts))
     return counts["conflict"] + sum(layer["status"] == "conflict" for row in rows for layer in row.get("opinions", {}).values())
 
