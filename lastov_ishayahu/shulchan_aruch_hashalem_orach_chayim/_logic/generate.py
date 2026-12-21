@@ -225,6 +225,6 @@ def generate(model):
 if __name__ == "__main__":
     conflicts = 0
     for path in sorted(ROOT.glob("tochen_*.json")):
-        if not path.name.endswith(".coverage.json"):
+        if not path.name.endswith(".coverage.json") and path.name != "tochen_principles.json":
             conflicts += generate(json.loads(path.read_text(encoding="utf-8")))
     raise SystemExit(bool(conflicts))
