@@ -345,6 +345,223 @@
       "interpretation": "Следует устрожаться согласно второму мнению.",
       "reasoning": "Прямое заключение Альтер Ребе в конце §1; §2 не исследуется.",
       "depends_on": []
+    },
+    {
+      "id": "AR-009",
+      "status": "confirmed",
+      "scope": "partial",
+      "conditions": {
+        "tool_days": "yes",
+        "previous": "no"
+      },
+      "source": {
+        "reference": "Шульхан Арух а-Рав 504:4",
+        "quotation": "אפילו שוחקן אחד אחד כיון שדרך לשחוק הרבה ביחד ביום אחד לצורך ימים רבים",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_הרב_אורח_חיים_תקד",
+        "verified_from": "Сохранённая транскрипция ранее изученного печатного текста; повторная сверка необходима."
+      },
+      "interpretation": "Запрещено обычное использование инструмента",
+      "reasoning": "Обычное использование для многодневных заготовок данного продукта; разрешение шинуем не установлено.",
+      "depends_on": [],
+      "practical_result": "Запрещено обычным способом"
+    },
+    {
+      "id": "AR-010",
+      "status": "confirmed",
+      "scope": "partial",
+      "conditions": {},
+      "source": {
+        "reference": "Шульхан Арух а-Рав 504:5",
+        "quotation": "אבל מותר לגרור הגבינה במורג חרוץ לפי שאין דרך לגרור הרבה אלא מה שהוא צריך לשעתו",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_הרב_אורח_חיים_תקד",
+        "verified_from": "Сохранённая транскрипция ранее изученного печатного текста; повторная сверка необходима."
+      },
+      "interpretation": "Происхождение не различает исследованные случаи",
+      "reasoning": "Сыр и специи подчинены одинаковым условиям потери вкуса и знания.",
+      "depends_on": [
+        "AR-003",
+        "AR-005"
+      ],
+      "independent_criterion": "ground"
+    },
+    {
+      "id": "AR-011",
+      "status": "confirmed",
+      "scope": "partial",
+      "conditions": {
+        "previous": "no",
+        "tool_days": "no",
+        "loss": "taste",
+        "known": "no"
+      },
+      "source": {
+        "reference": "Шульхан Арух а-Рав 504:2",
+        "quotation": "נוהגין להחמיר לשנות קצת בדיכתן",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_הרב_אורח_חיים_תקד",
+        "verified_from": "Сохранённая транскрипция ранее изученного печатного текста; повторная сверка необходима."
+      },
+      "interpretation": "Обычай небольшого шинуя",
+      "reasoning": "§2 добавляет обычай к разрешению второго мнения.",
+      "depends_on": [
+        "AR-006"
+      ],
+      "practical_result": "Небольшой шинуй (обычай)"
+    },
+    {
+      "id": "AR-012",
+      "status": "confirmed",
+      "scope": "partial",
+      "conditions": {
+        "previous": "no",
+        "tool_days": "no",
+        "loss": "none"
+      },
+      "source": {
+        "reference": "Шульхан Арух а-Рав 504:5",
+        "quotation": "צריך לשנות קצת מדרך החול כיון שהיה אפשר לגרור אותה מערב יום טוב ולא היה טעמה מפיג",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_הרב_אורח_חיים_תקד",
+        "verified_from": "Сохранённая транскрипция ранее изученного печатного текста; повторная сверка необходима."
+      },
+      "interpretation": "Обязательный небольшой шинуй",
+      "reasoning": "Прямое требование для сыра и аналогичное правило §1.",
+      "depends_on": [
+        "AR-003",
+        "AR-007"
+      ],
+      "practical_result": "Небольшой шинуй (обязанность)"
+    },
+    {
+      "id": "AR-013",
+      "status": "confirmed",
+      "scope": "partial",
+      "conditions": {
+        "previous": "no",
+        "tool_days": "no",
+        "loss": "taste",
+        "known": "yes"
+      },
+      "source": {
+        "reference": "Шульхан Арух а-Рав 504:5",
+        "quotation": "יש להחמיר ולעשות שינוי מעט אם היה יודע מאתמול שיצטרך לגרור למחר",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_הרב_אורח_חיים_תקד",
+        "verified_from": "Сохранённая транскрипция ранее изученного печатного текста; повторная сверка необходима."
+      },
+      "interpretation": "Небольшой шинуй по второму мнению",
+      "reasoning": "Прямое распространение второго мнения на сыр.",
+      "depends_on": [
+        "AR-005",
+        "AR-008"
+      ],
+      "practical_result": "Небольшой шинуй (устрожение)"
+    },
+    {
+      "id": "AR-014",
+      "status": "confirmed",
+      "scope": "partial",
+      "conditions": {
+        "previous": "yes",
+        "tool_days": "no",
+        "product_days": "no"
+      },
+      "source": {
+        "reference": "Шульхан Арух а-Рав 504:6",
+        "quotation": "מותר לגרור כדרכו במורג חרוץ לחם האפוי ... שאין טחינה אחר טחינה",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_הרב_אורח_חיים_תקד",
+        "verified_from": "Сохранённая транскрипция ранее изученного печатного текста; повторная сверка необходима."
+      },
+      "interpretation": "Без шинуя при повторном измельчении",
+      "reasoning": "В пределах разрешённого способа; многодневные заготовки остаются открытыми.",
+      "depends_on": [],
+      "practical_result": "Без шинуя"
+    },
+    {
+      "id": "AR-15",
+      "status": "confirmed",
+      "scope": "universal",
+      "conditions": {
+        "previous": "yes",
+        "tool_days": "no",
+        "product_days": "no"
+      },
+      "source": {
+        "reference": "Шульхан Арух а-Рав 504:6",
+        "quotation": "שאין טחינה אחר טחינה ... פרורים הנטחנים ודקים כקמח",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_הרב_אורח_חיים_תקד",
+        "verified_from": "Сохранённая транскрипция ранее изученного печатного текста; повторная сверка необходима."
+      },
+      "interpretation": "Независимость от loss",
+      "reasoning": "Повторное измельчение в разрешённом способе; для ground также §5.",
+      "depends_on": [
+        "AR-014"
+      ],
+      "independent_criterion": "loss"
+    },
+    {
+      "id": "AR-16",
+      "status": "confirmed",
+      "scope": "universal",
+      "conditions": {
+        "previous": "yes",
+        "tool_days": "no",
+        "product_days": "no"
+      },
+      "source": {
+        "reference": "Шульхан Арух а-Рав 504:6",
+        "quotation": "שאין טחינה אחר טחינה ... פרורים הנטחנים ודקים כקמח",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_הרב_אורח_חיים_תקד",
+        "verified_from": "Сохранённая транскрипция ранее изученного печатного текста; повторная сверка необходима."
+      },
+      "interpretation": "Независимость от known",
+      "reasoning": "Повторное измельчение в разрешённом способе; для ground также §5.",
+      "depends_on": [
+        "AR-014"
+      ],
+      "independent_criterion": "known"
+    },
+    {
+      "id": "AR-17",
+      "status": "confirmed",
+      "scope": "universal",
+      "conditions": {
+        "previous": "yes",
+        "tool_days": "no",
+        "product_days": "no"
+      },
+      "source": {
+        "reference": "Шульхан Арух а-Рав 504:6",
+        "quotation": "שאין טחינה אחר טחינה ... פרורים הנטחנים ודקים כקמח",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_הרב_אורח_חיים_תקד",
+        "verified_from": "Сохранённая транскрипция ранее изученного печатного текста; повторная сверка необходима."
+      },
+      "interpretation": "Независимость от ground",
+      "reasoning": "Повторное измельчение в разрешённом способе; для ground также §5.",
+      "depends_on": [
+        "AR-014",
+        "AR-010"
+      ],
+      "independent_criterion": "ground"
+    },
+    {
+      "id": "AR-18",
+      "status": "confirmed",
+      "scope": "universal",
+      "conditions": {
+        "previous": "yes",
+        "tool_days": "no",
+        "product_days": "no"
+      },
+      "source": {
+        "reference": "Шульхан Арух а-Рав 504:6",
+        "quotation": "שאין טחינה אחר טחינה ... פרורים הנטחנים ודקים כקמח",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_הרב_אורח_חיים_תקד",
+        "verified_from": "Сохранённая транскрипция ранее изученного печатного текста; повторная сверка необходима."
+      },
+      "interpretation": "Независимость от fine",
+      "reasoning": "Повторное измельчение в разрешённом способе; для ground также §5.",
+      "depends_on": [
+        "AR-014"
+      ],
+      "independent_criterion": "fine"
     }
   ],
   "adopted_opinion": {
