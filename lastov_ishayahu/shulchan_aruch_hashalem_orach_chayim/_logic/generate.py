@@ -141,8 +141,25 @@ def evaluate(model):
         rows.append(row)
     return rows
 
+def independence_proofs(model, group, criterion, nodes, validity, reviews):
+    """Only explicit, approved, universally scoped independence statements."""
+    values = {row["case"][criterion["id"]] for row in group}
+    if None in values or values != set(criterion["values"]) or len(values) < 2:
+        return []
+    return sorted(n["id"] for n in nodes.values()
+                  if n["kind"] == "statements"
+                  and n.get("independent_criterion") == criterion["id"]
+                  and n.get("scope") == "universal"
+                  and isinstance(n.get("conditions"), dict)
+                  and criterion["id"] not in n["conditions"]
+                  and validity[n["id"]] and reviews[n["id"]] == "approved"
+                  and all(matches(row["case"], n["conditions"]) for row in group))
+
 def generate(model):
     rows = evaluate(model)
+    nodes, validity = proof_graph(model)
+    fingerprints, reviews = review_graph(model, nodes)
+    reductions = []
     output = (BOOK / model["output"]).resolve()
     if output.parent != BOOK / "illustrations" or output.suffix != ".svg":
         raise ValueError("Invalid output path")
@@ -189,6 +206,12 @@ def generate(model):
         if list(buckets) == [None]:
             return build(group, depth+1)
         edges = tuple((v, build(g, depth+1)) for v,g in buckets.items())
+        if len({target for _, target in edges}) == 1:
+            proofs = independence_proofs(model, group, c, nodes, validity, reviews)
+            if proofs:
+                reductions.append({"criterion": c["id"], "proof": proof_closure(proofs, nodes),
+                                   "cases": [r["case"] for r in group]})
+                return edges[0][1]
         key = ("decision", c["id"], edges)
         fresh = key not in intern
         name = node(key, "shape=diamond,label="+q(c["label"]))
@@ -204,8 +227,6 @@ def generate(model):
     output.parent.mkdir(exist_ok=True)
     subprocess.run(["dot","-Tsvg","-o",str(output)],input="\n".join(dot),text=True,check=True)
     report = ROOT / (model["id"]+".coverage.json")
-    nodes, validity = proof_graph(model)
-    fingerprints, reviews = review_graph(model, nodes)
     previous = json.loads(report.read_text(encoding="utf-8")) if report.exists() else {}
     old = previous.get("fingerprints", {})
     changes = {"added": sorted(fingerprints.keys()-old.keys()),
@@ -218,7 +239,7 @@ def generate(model):
                                 for r in rows if old_cases.get(json.dumps(r["case"],sort_keys=True)) != r]
     report.write_text(json.dumps({"counts":dict(counts),"cases":rows,"proof_nodes":nodes,
                                   "proof_validity":validity,"fingerprints":fingerprints,
-                                  "reviews":reviews,"opinions":model.get("opinions", {}), "adopted_opinion":model.get("adopted_opinion"), "changes":changes},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+                                  "reviews":reviews,"reductions":reductions,"opinions":model.get("opinions", {}), "adopted_opinion":model.get("adopted_opinion"), "changes":changes},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(model["id"],dict(counts))
     return counts["conflict"] + sum(layer["status"] == "conflict" for row in rows for layer in row.get("opinions", {}).values())
 
