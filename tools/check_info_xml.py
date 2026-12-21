@@ -15,6 +15,7 @@ EXEMPT_SUBTREES = frozenset({
     "lastov_ishayahu/chronos/illustrations",
     "lastov_ishayahu/parasha_lessons/illustrations",
     "lastov_ishayahu/shulchan_aruch_hashalem_orach_chayim/illustrations",
+    "lastov_ishayahu/shulchan_aruch_hashalem_orach_chayim/_logic",
     "shneur_zalman_of_liadi/likutei_torah_al_devarim/meta",
     "sholom_dovber_schneersohn/sefer_hamaamarim_5656/meta",
     "sholom_dovber_schneersohn/sefer_hamaamarim_5663/meta",
