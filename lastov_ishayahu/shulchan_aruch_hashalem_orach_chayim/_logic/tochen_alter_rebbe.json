@@ -306,5 +306,54 @@
     "opinion": "second",
     "statement": "AR-008"
   },
-  "reviews": {}
+  "reviews": {
+    "AR-001": {
+      "status": "approved",
+      "fingerprint": "485282504669efe07212be7a6271a804ad0cb1ee4c7785e15fff2e2323030a1a",
+      "reviewer": "Ishayahu",
+      "confirmation": "21.12.2026: Я все подтверждаю, можно их, соответственно зафиксировать"
+    },
+    "AR-002": {
+      "status": "approved",
+      "fingerprint": "ca35b34bd89bd903671eb60a7a0e59d41cb61ff4b8f3e0cfcb8d88faec052cb1",
+      "reviewer": "Ishayahu",
+      "confirmation": "21.12.2026: Я все подтверждаю, можно их, соответственно зафиксировать"
+    },
+    "AR-003": {
+      "status": "approved",
+      "fingerprint": "d7e5b341e2673440f2457c1e0af9c4b5a7d07cfa304b5d4ebd5479253ad3e396",
+      "reviewer": "Ishayahu",
+      "confirmation": "21.12.2026: Я все подтверждаю, можно их, соответственно зафиксировать"
+    },
+    "AR-004": {
+      "status": "approved",
+      "fingerprint": "3bfeebab3767b90d2c1f689a5140f3c7c1d0a2f8a68405df3c84d86cfadcdd25",
+      "reviewer": "Ishayahu",
+      "confirmation": "21.12.2026: Я все подтверждаю, можно их, соответственно зафиксировать"
+    },
+    "AR-005": {
+      "status": "approved",
+      "fingerprint": "26e25938c63b08ec217d0b79f4e006ec18a0762e9afc2baaf9ef3a0f84be44e9",
+      "reviewer": "Ishayahu",
+      "confirmation": "21.12.2026: Я все подтверждаю, можно их, соответственно зафиксировать"
+    },
+    "AR-006": {
+      "status": "approved",
+      "fingerprint": "4fb5e3f22e1feac4c9b32a889bd59d5b039a091e4a02ff1949161d3caeb5e75c",
+      "reviewer": "Ishayahu",
+      "confirmation": "21.12.2026: Я все подтверждаю, можно их, соответственно зафиксировать"
+    },
+    "AR-007": {
+      "status": "approved",
+      "fingerprint": "857e4de33549c0aeed8d2583b5f6d82fc4297da3444766ae311309e66f6a5dc0",
+      "reviewer": "Ishayahu",
+      "confirmation": "21.12.2026: Я все подтверждаю, можно их, соответственно зафиксировать"
+    },
+    "AR-008": {
+      "status": "approved",
+      "fingerprint": "b7f312458e5943ce7f5e4c14d05657880bd60b4dd2be1f91aaccc05c794a9cb1",
+      "reviewer": "Ishayahu",
+      "confirmation": "21.12.2026: Я все подтверждаю, можно их, соответственно зафиксировать"
+    }
+  }
 }
