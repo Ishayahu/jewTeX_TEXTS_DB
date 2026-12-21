@@ -173,7 +173,13 @@ def generate(model):
             label = states[row["status"]]
             if row["results"]:
                 label += "\\n"+", ".join(row["results"])
-            if row["rules"]:
+            if row.get("opinions"):
+                for opinion, layer in row["opinions"].items():
+                    candidates = layer["candidates"]
+                    if candidates:
+                        label += "\\n" + model["opinions"][opinion]["label"] + ": " + "; ".join(
+                            r["result"] + " [" + r["id"] + ", " + r["review"] + "]" for r in candidates)
+            elif row["rules"]:
                 label += "\\n"+", ".join(sorted(row["rules"]))
             return node(key, "label="+q(label.replace("\\n","\n"))+",color="+colors[row["status"]])
         c = model["criteria"][depth]
