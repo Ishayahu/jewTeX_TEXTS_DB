@@ -12,6 +12,7 @@ import sys
 EXEMPT_SUBTREES = frozenset({
     ".github",
     ".meta",
+    "_research",
     "lastov_ishayahu/chronos/illustrations",
     "lastov_ishayahu/parasha_lessons/illustrations",
     "lastov_ishayahu/shulchan_aruch_hashalem_orach_chayim/illustrations",
