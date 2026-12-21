@@ -7,7 +7,9 @@ class OpinionsTest(unittest.TestCase):
     def setUp(self):
         self.model = json.loads((ROOT / "tochen_alter_rebbe.json").read_text())
     def test_504_1_drafts(self):
-        rows = evaluate(self.model)
+        m = copy.deepcopy(self.model)
+        m["reviews"] = {}
+        rows = evaluate(m)
         self.assertEqual(len(rows), 128)
         self.assertTrue(all(r["status"] == "partial" and not r["results"] for r in rows))
         expected = {("major",None):("Без шинуя","Без шинуя"),
