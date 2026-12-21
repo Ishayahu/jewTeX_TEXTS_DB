@@ -1,0 +1,26 @@
+name: Generate halacha research diagrams
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: halacha-generation
+  cancel-in-progress: false
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y graphviz fonts-dejavu-core
+      - name: Generate diagrams and coverage
+        run: python3 lastov_ishayahu/shulchan_aruch_hashalem_orach_chayim/_logic/generate.py
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lastov_ishayahu/shulchan_aruch_hashalem_orach_chayim/illustrations/tochen_*.svg lastov_ishayahu/shulchan_aruch_hashalem_orach_chayim/_logic/*.coverage.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Regenerate halacha research diagrams"
+            git push origin HEAD:master
+          fi
