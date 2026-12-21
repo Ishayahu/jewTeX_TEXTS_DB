@@ -1,7 +1,7 @@
 import copy
 import json
 import unittest
-from generate import ROOT, evaluate, proof_graph, review_graph
+from generate import ROOT, evaluate, proof_graph, review_graph, independence_proofs
 
 class OpinionsTest(unittest.TestCase):
     def setUp(self):
@@ -32,6 +32,23 @@ class OpinionsTest(unittest.TestCase):
         _, states = review_graph(m,proof_graph(m)[0])
         self.assertEqual(states["AR-003"],"stale")
         self.assertEqual(states["AR-007"],"stale")
+
+class IndependenceTest(unittest.TestCase):
+    def test_requires_explicit_current_approval_and_full_domain(self):
+        c = {"id":"ground","values":["yes","no"]}
+        m = {"criteria":[c],"authority":"test","statements":[{"id":"I","independent_criterion":"ground","conditions":{},"scope":"universal","status":"confirmed","source":{"reference":"test","quotation":"test","url":"test"},"reasoning":"test","interpretation":"test"}]}
+        rows = [{"case":{"ground":v}} for v in c["values"]]
+        nodes, valid = proof_graph(m)
+        hashes, reviews = review_graph(m,nodes)
+        self.assertEqual(independence_proofs(m,rows,c,nodes,valid,reviews),[])
+        m["reviews"] = {"I":{"status":"approved","fingerprint":hashes["I"],"reviewer":"test","confirmation":"test"}}
+        _, reviews = review_graph(m,nodes)
+        self.assertEqual(independence_proofs(m,rows,c,nodes,valid,reviews),["I"])
+        self.assertEqual(independence_proofs(m,rows[:1],c,nodes,valid,reviews),[])
+        m["statements"][0]["reasoning"] = "changed"
+        nodes, valid = proof_graph(m)
+        _, reviews = review_graph(m,nodes)
+        self.assertEqual(independence_proofs(m,rows,c,nodes,valid,reviews),[])
 
 if __name__ == "__main__":
     unittest.main()
