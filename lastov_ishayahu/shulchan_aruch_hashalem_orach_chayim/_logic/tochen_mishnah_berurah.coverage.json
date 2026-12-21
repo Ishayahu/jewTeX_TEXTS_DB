@@ -2057,6 +2057,16 @@
   "fingerprints": {},
   "reviews": {},
   "reductions": [],
+  "optimized_order": [
+    "product_days",
+    "tool_days",
+    "fine",
+    "ground",
+    "previous",
+    "loss",
+    "known"
+  ],
+  "reachable_nodes": 8,
   "opinions": {},
   "adopted_opinion": null,
   "changes": {

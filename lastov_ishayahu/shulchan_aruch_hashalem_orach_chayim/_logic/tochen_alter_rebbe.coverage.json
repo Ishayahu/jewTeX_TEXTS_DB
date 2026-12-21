@@ -9823,6 +9823,16 @@
       ]
     }
   ],
+  "optimized_order": [
+    "fine",
+    "ground",
+    "product_days",
+    "tool_days",
+    "previous",
+    "loss",
+    "known"
+  ],
+  "reachable_nodes": 26,
   "opinions": {
     "first": {
       "label": "Первое мнение",
