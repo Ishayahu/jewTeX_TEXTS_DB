@@ -4,6 +4,7 @@ import hashlib
 import subprocess
 from pathlib import Path
 from collections import Counter
+from itertools import permutations
 
 ROOT = Path(__file__).resolve().parent
 BOOK = ROOT.parent
@@ -187,7 +188,7 @@ def generate(model):
             dot.append(name+" ["+attrs+"];")
         return intern[key]
     def build(group, depth):
-        if depth == len(model["criteria"]):
+        if depth == len(order):
             row = group[0]
             # A scoped practical conclusion can supersede the display of earlier
             # opinion layers only with explicit approved independence evidence.
@@ -214,7 +215,7 @@ def generate(model):
             for p in row.get("practical", []):
                 label += "\\n" + p["result"] + " [" + p["id"] + "]"
             return node(key, "label="+q(label.replace("\\n","\n"))+",color="+colors[row["status"]])
-        c = model["criteria"][depth]
+        c = order[depth]
         buckets = {}
         for row in group:
             buckets.setdefault(row["case"][c["id"]], []).append(row)
@@ -234,7 +235,34 @@ def generate(model):
             for v,target in edges:
                 dot.append(name+" -> "+target+" [label="+q(labels.get(v,v)) +"];")
         return name
-    root = build(rows, 0)
+    header = dot[:]
+    best = None
+    for order in permutations(model["criteria"]):
+        positions = {c["id"]: i for i, c in enumerate(order)}
+        if any(positions[k] >= positions[c["id"]] for c in order for k in c.get("when", {})):
+            continue
+        intern.clear()
+        reductions.clear()
+        dot[:] = header
+        root = build(rows, 0)
+        reachable = {root}
+        edges_by_source = {}
+        for line in dot:
+            if " -> " in line:
+                source, rest = line.split(" -> ", 1)
+                edges_by_source.setdefault(source, []).append(rest.split(" ", 1)[0])
+        stack = [root]
+        while stack:
+            for target in edges_by_source.get(stack.pop(), []):
+                if target not in reachable:
+                    reachable.add(target)
+                    stack.append(target)
+        score = (len(reachable), -len(reductions))
+        if best is None or score < best[0]:
+            best = (score, list(order), root, dot[:], reductions[:], reachable)
+    score, order, root, lines, saved_reductions, reachable = best
+    dot[:] = [line for line in lines if not line.startswith("n") or line.startswith("node ") or line.split(" ", 1)[0] in reachable]
+    reductions[:] = saved_reductions
     dot.append('start [label="Начало",shape=oval];')
     dot.append("start -> "+root+";")
     dot.append('legend [shape=note,label='+q("Общие ветви отражают одинаковое состояние исследования, а не доказанное равенство законов.\\nКомбинаций: "+str(len(rows)))+'];')
@@ -254,7 +282,7 @@ def generate(model):
                                 for r in rows if old_cases.get(json.dumps(r["case"],sort_keys=True)) != r]
     report.write_text(json.dumps({"counts":dict(counts),"cases":rows,"proof_nodes":nodes,
                                   "proof_validity":validity,"fingerprints":fingerprints,
-                                  "reviews":reviews,"reductions":reductions,"opinions":model.get("opinions", {}), "adopted_opinion":model.get("adopted_opinion"), "changes":changes},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+                                  "reviews":reviews,"reductions":reductions,"optimized_order":[c["id"] for c in order],"reachable_nodes":score[0],"opinions":model.get("opinions", {}), "adopted_opinion":model.get("adopted_opinion"), "changes":changes},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(model["id"],dict(counts))
     return counts["conflict"] + sum(layer["status"] == "conflict" for row in rows for layer in row.get("opinions", {}).values())
 
