@@ -563,6 +563,23 @@
         "AR-014"
       ],
       "independent_criterion": "fine"
+    },
+    {
+      "id": "AR-019",
+      "status": "confirmed",
+      "scope": "partial",
+      "conditions": {
+        "previous": "no",
+        "tool_days": "no",
+        "loss": "major"
+      },
+      "interpretation": "При существенной потере вкуса — без шинуя в изученной области",
+      "reasoning": "Оба мнения допускают обычное толчение при существенной потере вкуса; вывод согласован пользователем. Ограничения инструмента и области применимости сохраняются.",
+      "depends_on": [
+        "AR-001",
+        "AR-004"
+      ],
+      "practical_result": "Без шинуя"
     }
   ],
   "adopted_opinion": {
