@@ -2573,7 +2573,14 @@
           ]
         }
       },
-      "adopted_opinion": "second"
+      "adopted_opinion": "second",
+      "practical": [
+        {
+          "id": "AR-019",
+          "result": "Без шинуя",
+          "scope": "partial"
+        }
+      ]
     },
     {
       "case": {
@@ -3126,7 +3133,14 @@
           ]
         }
       },
-      "adopted_opinion": "second"
+      "adopted_opinion": "second",
+      "practical": [
+        {
+          "id": "AR-019",
+          "result": "Без шинуя",
+          "scope": "partial"
+        }
+      ]
     },
     {
       "case": {
@@ -3679,7 +3693,14 @@
           ]
         }
       },
-      "adopted_opinion": "second"
+      "adopted_opinion": "second",
+      "practical": [
+        {
+          "id": "AR-019",
+          "result": "Без шинуя",
+          "scope": "partial"
+        }
+      ]
     },
     {
       "case": {
@@ -4232,7 +4253,14 @@
           ]
         }
       },
-      "adopted_opinion": "second"
+      "adopted_opinion": "second",
+      "practical": [
+        {
+          "id": "AR-019",
+          "result": "Без шинуя",
+          "scope": "partial"
+        }
+      ]
     },
     {
       "case": {
@@ -7053,7 +7081,14 @@
           ]
         }
       },
-      "adopted_opinion": "second"
+      "adopted_opinion": "second",
+      "practical": [
+        {
+          "id": "AR-019",
+          "result": "Без шинуя",
+          "scope": "partial"
+        }
+      ]
     },
     {
       "case": {
@@ -7634,7 +7669,14 @@
           ]
         }
       },
-      "adopted_opinion": "second"
+      "adopted_opinion": "second",
+      "practical": [
+        {
+          "id": "AR-019",
+          "result": "Без шинуя",
+          "scope": "partial"
+        }
+      ]
     },
     {
       "case": {
@@ -8215,7 +8257,14 @@
           ]
         }
       },
-      "adopted_opinion": "second"
+      "adopted_opinion": "second",
+      "practical": [
+        {
+          "id": "AR-019",
+          "result": "Без шинуя",
+          "scope": "partial"
+        }
+      ]
     },
     {
       "case": {
@@ -8796,7 +8845,14 @@
           ]
         }
       },
-      "adopted_opinion": "second"
+      "adopted_opinion": "second",
+      "practical": [
+        {
+          "id": "AR-019",
+          "result": "Без шинуя",
+          "scope": "partial"
+        }
+      ]
     },
     {
       "case": {
@@ -9553,7 +9609,7 @@
     "AR-16": "approved",
     "AR-17": "approved",
     "AR-18": "approved",
-    "AR-019": "draft"
+    "AR-019": "approved"
   },
   "reductions": [
     {
@@ -14350,7 +14406,7 @@
     },
     {
       "criterion": "fine",
-      "target": "n0",
+      "target": "n3",
       "cases": [
         {
           "product_days": "yes",
@@ -14512,7 +14568,7 @@
     },
     {
       "criterion": "fine",
-      "target": "n0",
+      "target": "n3",
       "cases": [
         {
           "product_days": "no",
@@ -14993,9 +15049,7 @@
     "statement": "AR-008"
   },
   "changes": {
-    "added": [
-      "AR-019"
-    ],
+    "added": [],
     "removed": [],
     "modified": [],
     "review_changed": [
@@ -15007,6 +15061,1135 @@
     "current_counts": {
       "partial": 128
     },
-    "changed_cases": []
+    "changed_cases": [
+      {
+        "before": {
+          "case": {
+            "product_days": "yes",
+            "tool_days": "no",
+            "fine": "fine",
+            "ground": "yes",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second"
+        },
+        "after": {
+          "case": {
+            "product_days": "yes",
+            "tool_days": "no",
+            "fine": "fine",
+            "ground": "yes",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second",
+          "practical": [
+            {
+              "id": "AR-019",
+              "result": "Без шинуя",
+              "scope": "partial"
+            }
+          ]
+        }
+      },
+      {
+        "before": {
+          "case": {
+            "product_days": "yes",
+            "tool_days": "no",
+            "fine": "fine",
+            "ground": "no",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second"
+        },
+        "after": {
+          "case": {
+            "product_days": "yes",
+            "tool_days": "no",
+            "fine": "fine",
+            "ground": "no",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second",
+          "practical": [
+            {
+              "id": "AR-019",
+              "result": "Без шинуя",
+              "scope": "partial"
+            }
+          ]
+        }
+      },
+      {
+        "before": {
+          "case": {
+            "product_days": "yes",
+            "tool_days": "no",
+            "fine": "coarse",
+            "ground": "yes",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second"
+        },
+        "after": {
+          "case": {
+            "product_days": "yes",
+            "tool_days": "no",
+            "fine": "coarse",
+            "ground": "yes",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second",
+          "practical": [
+            {
+              "id": "AR-019",
+              "result": "Без шинуя",
+              "scope": "partial"
+            }
+          ]
+        }
+      },
+      {
+        "before": {
+          "case": {
+            "product_days": "yes",
+            "tool_days": "no",
+            "fine": "coarse",
+            "ground": "no",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second"
+        },
+        "after": {
+          "case": {
+            "product_days": "yes",
+            "tool_days": "no",
+            "fine": "coarse",
+            "ground": "no",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second",
+          "practical": [
+            {
+              "id": "AR-019",
+              "result": "Без шинуя",
+              "scope": "partial"
+            }
+          ]
+        }
+      },
+      {
+        "before": {
+          "case": {
+            "product_days": "no",
+            "tool_days": "no",
+            "fine": "fine",
+            "ground": "yes",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second"
+        },
+        "after": {
+          "case": {
+            "product_days": "no",
+            "tool_days": "no",
+            "fine": "fine",
+            "ground": "yes",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second",
+          "practical": [
+            {
+              "id": "AR-019",
+              "result": "Без шинуя",
+              "scope": "partial"
+            }
+          ]
+        }
+      },
+      {
+        "before": {
+          "case": {
+            "product_days": "no",
+            "tool_days": "no",
+            "fine": "fine",
+            "ground": "no",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second"
+        },
+        "after": {
+          "case": {
+            "product_days": "no",
+            "tool_days": "no",
+            "fine": "fine",
+            "ground": "no",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second",
+          "practical": [
+            {
+              "id": "AR-019",
+              "result": "Без шинуя",
+              "scope": "partial"
+            }
+          ]
+        }
+      },
+      {
+        "before": {
+          "case": {
+            "product_days": "no",
+            "tool_days": "no",
+            "fine": "coarse",
+            "ground": "yes",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second"
+        },
+        "after": {
+          "case": {
+            "product_days": "no",
+            "tool_days": "no",
+            "fine": "coarse",
+            "ground": "yes",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second",
+          "practical": [
+            {
+              "id": "AR-019",
+              "result": "Без шинуя",
+              "scope": "partial"
+            }
+          ]
+        }
+      },
+      {
+        "before": {
+          "case": {
+            "product_days": "no",
+            "tool_days": "no",
+            "fine": "coarse",
+            "ground": "no",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second"
+        },
+        "after": {
+          "case": {
+            "product_days": "no",
+            "tool_days": "no",
+            "fine": "coarse",
+            "ground": "no",
+            "previous": "no",
+            "loss": "major",
+            "known": null
+          },
+          "status": "partial",
+          "results": [],
+          "rules": [
+            "AR-001",
+            "AR-004"
+          ],
+          "applied": [],
+          "proof": [],
+          "opinions": {
+            "first": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-001"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-001",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-001"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-001"
+              ]
+            },
+            "second": {
+              "status": "partial",
+              "results": [],
+              "rules": [
+                "AR-004"
+              ],
+              "candidates": [
+                {
+                  "id": "AR-004",
+                  "result": "Без шинуя",
+                  "scope": "partial",
+                  "review": "approved"
+                }
+              ],
+              "approved_scoped": [
+                "AR-004"
+              ],
+              "applied": [],
+              "proof": [
+                "AR-004"
+              ]
+            }
+          },
+          "adopted_opinion": "second",
+          "practical": [
+            {
+              "id": "AR-019",
+              "result": "Без шинуя",
+              "scope": "partial"
+            }
+          ]
+        }
+      }
+    ]
   }
 }
