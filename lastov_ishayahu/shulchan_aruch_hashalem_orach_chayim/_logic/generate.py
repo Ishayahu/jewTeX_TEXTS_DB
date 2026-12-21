@@ -17,15 +17,60 @@ def enumerate_cases(criteria):
                  for v in (c["values"] if matches(case, c.get("when", {})) else [None])]
     return cases
 
+def proof_graph(model):
+    """Validate explicit provenance; never infer halachic entailment."""
+    nodes = {}
+    for kind in ("rules", "constraints"):
+        for entry in model[kind]:
+            ident = entry["id"]
+            if ident in nodes:
+                raise ValueError("Duplicate proof ID: " + ident)
+            nodes[ident] = dict(entry, kind=kind)
+    visiting, complete = set(), {}
+    def visit(ident):
+        if ident in visiting:
+            raise ValueError("Cyclic proof: " + ident)
+        if ident in complete:
+            return complete[ident]
+        if ident not in nodes:
+            raise ValueError("Missing proof dependency: " + ident)
+        visiting.add(ident)
+        n = nodes[ident]
+        deps = n.get("depends_on", [])
+        parents = [visit(d) for d in deps]
+        source = n.get("source")
+        direct = isinstance(source, dict) and all(source.get(k) for k in ("reference", "quotation", "url"))
+        grounded = (direct or bool(deps)) and all(parents)
+        valid = bool(grounded and n.get("status") == "confirmed" and n.get("reasoning") and n.get("interpretation"))
+        visiting.remove(ident)
+        complete[ident] = valid
+        return valid
+    for ident in nodes:
+        visit(ident)
+    return nodes, complete
+
+def proof_closure(ids, nodes):
+    seen = set()
+    def walk(ident):
+        if ident not in seen:
+            seen.add(ident)
+            for dep in nodes[ident].get("depends_on", []):
+                walk(dep)
+    for ident in ids:
+        walk(ident)
+    return sorted(seen)
+
 def evaluate(model):
+    nodes, valid = proof_graph(model)
     rows = []
     for case in enumerate_cases(model["criteria"]):
-        excluded = any(matches(case, c["conditions"]) for c in model["constraints"] if c.get("status") == "confirmed" and c.get("source"))
+        exclusions = [c for c in model["constraints"] if matches(case, c["conditions"]) and valid[c["id"]] and c.get("scope") == "universal"]
+        excluded = bool(exclusions)
         hits = [r for r in model["rules"] if matches(case, r["conditions"])]
-        confirmed = [r for r in hits if r.get("status") == "confirmed" and r.get("source") and r.get("scope") == "universal"]
+        confirmed = [r for r in hits if valid[r["id"]] and r.get("scope") == "universal"]
         results = {r["result"] for r in confirmed}
-        status = ("inapplicable" if excluded else "conflict" if len(results)>1 else "confirmed" if results else "partial" if hits else "unknown")
-        rows.append({"case":case,"status":status,"results":sorted(results),"rules":[r["id"] for r in hits]})
+        status = ("conflict" if excluded and results else "inapplicable" if excluded else "conflict" if len(results)>1 else "confirmed" if results else "partial" if hits else "unknown")
+        rows.append({"case":case,"status":status,"results":sorted(results),"rules":[r["id"] for r in hits], "applied":[r["id"] for r in confirmed+exclusions], "proof":proof_closure([r["id"] for r in confirmed+exclusions], nodes)})
     return rows
 
 def generate(model):
@@ -56,7 +101,7 @@ def generate(model):
     def build(group, depth):
         if depth == len(model["criteria"]):
             row = group[0]
-            key = ("terminal", row["status"], tuple(row["results"]), tuple(sorted(row["rules"])))
+            key = ("terminal", row["status"], tuple(row["results"]), tuple(sorted(row["rules"])), tuple(sorted(row["applied"])), tuple(row["proof"]))
             label = states[row["status"]]
             if row["results"]:
                 label += "\\n"+", ".join(row["results"])
@@ -85,7 +130,7 @@ def generate(model):
     output.parent.mkdir(exist_ok=True)
     subprocess.run(["dot","-Tsvg","-o",str(output)],input="\n".join(dot),text=True,check=True)
     report = ROOT / (model["id"]+".coverage.json")
-    report.write_text(json.dumps({"counts":dict(counts),"cases":rows},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    report.write_text(json.dumps({"counts":dict(counts),"cases":rows,"proof_nodes":proof_graph(model)[0],"proof_validity":proof_graph(model)[1]},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(model["id"],dict(counts))
     return counts["conflict"]
 
