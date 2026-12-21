@@ -138,6 +138,9 @@ def evaluate(model):
         if opinions:
             row["opinions"] = layers
             row["adopted_opinion"] = chosen
+        practical = [n for n in nodes.values() if n.get("practical_result") and approved(n) and matches(case,n["conditions"])]
+        if practical:
+            row["practical"] = [{"id":n["id"],"result":n["practical_result"],"scope":n["scope"]} for n in practical]
         rows.append(row)
     return rows
 
@@ -186,7 +189,7 @@ def generate(model):
     def build(group, depth):
         if depth == len(model["criteria"]):
             row = group[0]
-            key = ("terminal", row["status"], tuple(row["results"]), tuple(sorted(row["rules"])), tuple(sorted(row["applied"])), tuple(row["proof"]), json.dumps(row.get("opinions", {}), sort_keys=True), row.get("adopted_opinion"))
+            key = ("terminal", row["status"], tuple(row["results"]), tuple(sorted(row["rules"])), tuple(sorted(row["applied"])), tuple(row["proof"]), json.dumps(row.get("opinions", {}), sort_keys=True), row.get("adopted_opinion"), json.dumps(row.get("practical", []), sort_keys=True))
             label = states[row["status"]]
             if row["results"]:
                 label += "\\n"+", ".join(row["results"])
@@ -198,6 +201,8 @@ def generate(model):
                             r["result"] + " [" + r["id"] + ", " + r["review"] + "]" for r in candidates)
             elif row["rules"]:
                 label += "\\n"+", ".join(sorted(row["rules"]))
+            for p in row.get("practical", []):
+                label += "\\n" + p["result"] + " [" + p["id"] + "]"
             return node(key, "label="+q(label.replace("\\n","\n"))+",color="+colors[row["status"]])
         c = model["criteria"][depth]
         buckets = {}
