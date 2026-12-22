@@ -2,9 +2,9 @@
 <content>
   <header type="chapter" level="0" name="7" verbouse_name="Кровь ниды" text_link="https://www.sefaria.org/Mishnah_Niddah.7">
     <header type="mishna" level="1" name="1">
-      <p-ai id="mishna-niddah-7-1-1">Кровь ниды и плоть мёртвого делают нечистым и во влажном, и в сухом состоянии.</p-ai>
-      <p-ai id="mishna-niddah-7-1-2">Но истечение [зава], мокрота, слюна, шерец, падаль и семенная жидкость делают нечистым во влажном состоянии, но не делают нечистым в сухом. Если же их можно размочить и вернуть в прежнее состояние, они делают нечистым и во влажном, и в сухом состоянии.</p-ai>
-      <p-ai id="mishna-niddah-7-1-3">Сколько времени их размачивают? В тепловатой воде — сутки. Раби Йоси говорит: «Сухая плоть мёртвого, которую невозможно размочить и вернуть в прежнее состояние, чиста».</p-ai>
+      <p-ai id="mishna-niddah-7-1-1">Кровь ниды<link upper="upper" author="tosafot" book="tosafot_al_niddah" chapter="7" siman_katan="54b:Кровь ниды">Тосафот</link> и плоть мёртвого делают нечистым и во влажном, и в сухом состоянии.</p-ai>
+      <p-ai id="mishna-niddah-7-1-2">Но истечение [зава], мокрота<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="7" siman_katan="54b:Мокрота">Раши</link>, слюна, шерец, падаль и семенная жидкость делают нечистым во влажном состоянии, но не делают нечистым в сухом. Если же их можно размочить и вернуть в прежнее состояние, они делают нечистым и во влажном, и в сухом состоянии.</p-ai>
+      <p-ai id="mishna-niddah-7-1-3">Сколько времени их размачивают<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="7" siman_katan="54b:Сколько времени размачивают">Раши</link>? В тепловатой воде — сутки<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="7" siman_katan="54b:В тепловатой воде сутки">Раши</link>. Раби Йоси говорит: «Сухая плоть мёртвого, которую невозможно размочить и вернуть в прежнее состояние, чиста».</p-ai>
     </header>
   </header>
 </content>
