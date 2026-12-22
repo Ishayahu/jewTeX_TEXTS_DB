@@ -32,7 +32,7 @@
     </header>
     <header type="mishna" level="1" name="9">
       <p-ai id="mishna-niddah-6-9-1">Всё, у чего есть чешуя<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Чешуя">Раши</link>, имеет плавник<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Плавник">Раши</link>; а есть имеющее плавник, но не имеющее чешуи.</p-ai>
-      <p-ai id="mishna-niddah-6-9-2">Всё, у чего есть рога, имеет копыта<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Есть копыта">Раши</link>; а есть имеющее копыта<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Есть имеющее копыта">Раши</link>, но не имеющее рогов.</p-ai>
+      <p-ai id="mishna-niddah-6-9-2">Всё, у чего есть рога<link upper="upper" author="tosafot" book="tosafot_al_hullin" chapter="3" siman_katan="59b:Вот признаки дикого животного">Тосафот: признаки дикого животного</link><link upper="upper" author="tosafot" book="tosafot_al_hullin" chapter="3" siman_katan="59b:И кереш хотя у него только один рог">Тосафот: кереш</link><link upper="upper" author="moses_ben_nachman" book="chiddushei_ramban_on_hullin" chapter="3" siman_katan="59b:То что мы учили">Рамбан</link><link upper="upper" author="shlomo_adani" book="melekhet_shlomo_on_niddah" chapter="6" mishna="9" siman_katan="Всё у чего есть рога">Мелехет Шломо</link>, имеет копыта<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Есть копыта">Раши</link>; а есть имеющее копыта<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="51b:Есть имеющее копыта">Раши</link>, но не имеющее рогов.</p-ai>
     </header>
     <header type='mishna' level='1' name='10'>
       <header type='ref' name='Часть 1'>
@@ -45,7 +45,7 @@
     </header>
     <header type="mishna" level="1" name="11">
       <p-ai id="mishna-niddah-6-11-1">Девочка, у которой появились два волоска, или совершает халицу, или вступает в ибум, и обязана всеми заповедями, о которых сказано в Торе.</p-ai>
-      <p-ai id="mishna-niddah-6-11-2">И также мальчик, у которого появились два волоска, обязан всеми заповедями, о которых сказано в Торе, и пригоден быть непокорным и мятежным сыном<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52a:Пригоден быть непокорным и мятежным сыном">Раши</link> с тех пор, как у него появились два волоска, до тех пор, пока не окружит борода — нижняя, а не верхняя<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52a:Нижняя, а не верхняя">Раши</link>; но мудрецы говорили чистым языком.</p-ai>
+      <p-ai id="mishna-niddah-6-11-2">И также мальчик, у которого появились два волоска, обязан всеми заповедями, о которых сказано в Торе, и пригоден быть непокорным и мятежным сыном<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52a:Пригоден быть непокорным и мятежным сыном">Раши</link> с тех пор, как у него появились два волоска, до тех пор, пока не окружит борода — нижняя, а не верхняя<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52a:Нижняя, а не верхняя">Раши</link><link upper="upper" author="yisrael_lipschitz" book="tiferet_yisrael_on_sanhedrin" chapter="8" mishna="1" siman_katan="Пока не окружит борода">Тиферет Исраэль: почему сначала сказано просто «борода»</link>; но мудрецы говорили чистым языком<link upper="upper" author="yisrael_lipschitz" book="tiferet_yisrael_on_niddah" chapter="6" mishna="11" siman_katan="Не верхняя но мудрецы говорили чистым языком">Тиферет Исраэль на Ниду</link><link upper="upper" author="talmud" book="pesahim" daf="3a" ref="Чистота языка">Псахим 3а</link><link upper="upper" author="moses_ben_maimon" book="moreh_nevukhim" chapter="8" ref="Названия половых органов и действий">Море невухим III:8</link><link upper="upper" author="moses_ben_nachman" book="ramban_al_shemot" chapter="30" posuk="13" siman_katan="Половина шекеля в священном шекеле">Рамбан, Шмот 30:13</link>.</p-ai>
       <p-ai id="mishna-niddah-6-11-3">Девочка, у которой появились два волоска, не может совершить миун. Раби Йеуда говорит: «Пока не умножится чёрное».</p-ai>
     </header>
     <header type="mishna" level="1" name="12">
@@ -54,6 +54,11 @@
     </header>
     <header type="mishna" level="1" name="13">
       <p-ai id="mishna-niddah-6-13-1">Видящая пятно — её счёт нарушен<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52b:Её счёт нарушен">Раши</link>, и она опасается зива<link upper="upper" author="shlomo_yitzchaki" book="rashi_al_niddah" chapter="6" siman_katan="52b:И опасается зива">Раши</link>, — слова раби Меира. А мудрецы говорят: «В пятнах нет [опасения] зива».</p-ai>
+    </header>
+    <header type="mishna" level="1" name="14">
+      <p-ai id="mishna-niddah-6-14-1">Увидевшая [кровь] в сумерки одиннадцатого дня [дней зива] находится в сомнении: начало ли это [периода] ниды или конец [периода] ниды, начало ли это [периода] зива или конец [периода] зива.</p-ai>
+      <p-ai id="mishna-niddah-6-14-2">[Увидевшая кровь] в сороковой день [после рождения] мальчика или в восьмидесятый день [после рождения] девочки — в сумерки каждого из этих дней — находится в сомнении.</p-ai>
+      <p-ai id="mishna-niddah-6-14-3">Сказал раби Йеошуа: «Пока вы исправляете положение неразумных, придите и исправьте положение разумных».</p-ai>
     </header>
   </header>
 </content>
