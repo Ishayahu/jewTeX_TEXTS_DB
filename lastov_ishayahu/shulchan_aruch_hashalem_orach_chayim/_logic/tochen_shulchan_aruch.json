@@ -1,0 +1,184 @@
+{
+  "id": "tochen_shulchan_aruch",
+  "title": "Измельчение в йом-тов",
+  "authority": "Шульхан Арух",
+  "output": "illustrations/tochen_shulchan_aruch.svg",
+  "criteria": [
+    {
+      "id": "product_days",
+      "label": "Продукт обычно измельчают на несколько дней?",
+      "values": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "tool_days",
+      "label": "Инструмент обычно используют на несколько дней?",
+      "values": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "fine",
+      "label": "Степень измельчения (возможно, перенести выше)",
+      "values": [
+        "fine",
+        "coarse"
+      ]
+    },
+    {
+      "id": "ground",
+      "label": "Растёт из земли?",
+      "values": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "previous",
+      "label": "Уже измельчался?",
+      "values": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "loss",
+      "label": "Последствия предварительного измельчения",
+      "values": [
+        "major",
+        "taste",
+        "none"
+      ]
+    },
+    {
+      "id": "known",
+      "label": "Необходимость известна заранее?",
+      "values": [
+        "yes",
+        "no"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "SA-001",
+      "conditions": {
+        "loss": "major"
+      },
+      "result": "Без шинуя",
+      "status": "confirmed",
+      "scope": "partial",
+      "domain": "Толчение в ступке для нужд йом-това, §504:1",
+      "source": {
+        "reference": "Орах Хаим 504:1",
+        "quotation": "דכין את התבלין כדרכן",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תקד",
+        "verified_from": "Согласованный разбор в чате; оригинал подлежит повторной сверке."
+      },
+      "interpretation": "Без шинуя",
+      "reasoning": "Сильная потеря включена в разрешение толочь специи обычным способом.",
+      "depends_on": []
+    },
+    {
+      "id": "SA-002",
+      "conditions": {
+        "loss": "taste"
+      },
+      "result": "Без шинуя",
+      "status": "confirmed",
+      "scope": "partial",
+      "domain": "Толчение в ступке для нужд йом-това, §504:1",
+      "source": {
+        "reference": "Орах Хаим 504:1",
+        "quotation": "דכין את התבלין כדרכן",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תקד",
+        "verified_from": "Согласованный разбор в чате; оригинал подлежит повторной сверке."
+      },
+      "interpretation": "Без шинуя",
+      "reasoning": "Даже небольшая потеря вкуса достаточна.",
+      "depends_on": []
+    },
+    {
+      "id": "SA-003",
+      "conditions": {
+        "loss": "none"
+      },
+      "result": "С шинуем",
+      "status": "confirmed",
+      "scope": "partial",
+      "domain": "Толчение в ступке для нужд йом-това, §504:1",
+      "source": {
+        "reference": "Орах Хаим 504:1",
+        "quotation": "ואפילו מלח אינו נידוך ביום טוב אלא אם כן הטה המכתש או שידוך בקערה",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תקד",
+        "verified_from": "Согласованный разбор в чате; оригинал подлежит повторной сверке."
+      },
+      "interpretation": "С шинуем",
+      "reasoning": "Согласованный вывод для толчения без потери вкуса.",
+      "depends_on": []
+    }
+  ],
+  "constraints": [],
+  "statements": [
+    {
+      "id": "SA-004",
+      "status": "confirmed",
+      "scope": "partial",
+      "conditions": {},
+      "independent_criterion": "ground",
+      "source": {
+        "reference": "Орах Хаим 504:1",
+        "quotation": "דכין את התבלין כדרכן",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תקד",
+        "verified_from": "Согласованный разбор в чате; оригинал подлежит повторной сверке."
+      },
+      "interpretation": "Происхождение сырья не влияет в изученной области.",
+      "reasoning": "Сопоставление соли и специй; пользователь утвердил логический вывод.",
+      "depends_on": [
+        "SA-002",
+        "SA-003"
+      ]
+    },
+    {
+      "id": "SA-005",
+      "status": "confirmed",
+      "scope": "partial",
+      "conditions": {},
+      "source": {
+        "reference": "Орах Хаим 504:1",
+        "quotation": "ואין שוחקין את הפלפלין ואת החרדל בריחים שלהם משום דהוי כעובדין דחול",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תקד",
+        "verified_from": "Согласованный разбор в чате; оригинал подлежит повторной сверке."
+      },
+      "interpretation": "Мельницы для перца и горчицы запрещены משום עובדין דחול.",
+      "reasoning": "Запрет конкретных инструментов; общий критерий пока не установлен.",
+      "depends_on": []
+    }
+  ],
+  "reviews": {},
+  "open_questions": [
+    {
+      "id": "SA-Q-001",
+      "status": "work_needed",
+      "criteria": [
+        "known"
+      ],
+      "hypothesis": "Знание потребности заранее не влияет",
+      "verification": "Бейт Йосеф 504"
+    },
+    {
+      "id": "SA-Q-002",
+      "status": "work_needed",
+      "criteria": [
+        "tool_days",
+        "product_days",
+        "fine"
+      ],
+      "question": "Общий критерий עובדין דחול",
+      "verification": "Бейт Йосеф 504"
+    }
+  ]
+}
