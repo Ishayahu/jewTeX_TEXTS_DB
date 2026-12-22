@@ -1,0 +1,100 @@
+{
+  "id": "tochen_rema",
+  "title": "Измельчение в йом-тов",
+  "authority": "Рамо",
+  "output": "illustrations/tochen_rema.svg",
+  "criteria": [
+    {
+      "id": "product_days",
+      "label": "Продукт обычно измельчают на несколько дней?",
+      "values": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "tool_days",
+      "label": "Инструмент обычно используют на несколько дней?",
+      "values": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "fine",
+      "label": "Степень измельчения (возможно, перенести выше)",
+      "values": [
+        "fine",
+        "coarse"
+      ]
+    },
+    {
+      "id": "ground",
+      "label": "Растёт из земли?",
+      "values": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "previous",
+      "label": "Уже измельчался?",
+      "values": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "loss",
+      "label": "Последствия предварительного измельчения",
+      "values": [
+        "major",
+        "taste",
+        "none"
+      ]
+    },
+    {
+      "id": "known",
+      "label": "Необходимость известна заранее?",
+      "values": [
+        "yes",
+        "no"
+      ]
+    }
+  ],
+  "rules": [],
+  "constraints": [],
+  "statements": [
+    {
+      "id": "REMA-001",
+      "status": "confirmed",
+      "scope": "partial",
+      "conditions": {},
+      "source": {
+        "reference": "Орах Хаим 504:1",
+        "quotation": "ומיהו נוהגין לשנות קצת במדוכת תבלין וכן ראוי להורות",
+        "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תקד",
+        "verified_from": "Согласованный разбор в чате; оригинал подлежит повторной сверке."
+      },
+      "interpretation": "Принято немного изменять способ толчения специй; так правильно указывать другим.",
+      "reasoning": "Дополнительный обычай Рамо; не распространять автоматически на все продукты.",
+      "depends_on": []
+    }
+  ],
+  "reviews": {},
+  "open_questions": [
+    {
+      "id": "REMA-Q-001",
+      "status": "work_needed",
+      "criteria": [
+        "loss"
+      ],
+      "question": "Распространяется ли обычай на сильную потерю вкуса?"
+    },
+    {
+      "id": "REMA-Q-002",
+      "status": "work_needed",
+      "question": "В остальном предположительно согласен с ША; формальное наследование пока не реализовано."
+    }
+  ]
+}
