@@ -539,6 +539,7 @@
 			<xsl:if test="@work_needed">
 				<xsl:attribute name='class'>work_needed</xsl:attribute>
 			</xsl:if>
+            <xsl:if test="ancestor::daf"><span style="float: right; color: #888; font-size: 0.75em; margin-left: 0.6em;"><xsl:number level="any" count="p|p-ai" from="daf"/></span></xsl:if>
             <xsl:apply-templates/>
         </p>
     </xsl:template>
@@ -549,7 +550,8 @@
             <xsl:if test="@id">
                 <xsl:attribute name="id"><xsl:value-of select="@id"/></xsl:attribute>
             </xsl:if>
-            <span class="ai-translation-label">Автоматический перевод · не проверен<xsl:text> · абзац №</xsl:text><xsl:number level="any" count="p|p-ai" from="daf|header[@type='chapter']"/><xsl:if test="@id"><xsl:text> · </xsl:text><a href="#{@id}"><xsl:text>#</xsl:text><xsl:value-of select="@id"/></a></xsl:if></span>
+            <xsl:if test="ancestor::daf"><span style="float: right; color: #888; font-size: 0.75em; margin-left: 0.6em;"><xsl:number level="any" count="p|p-ai" from="daf"/></span></xsl:if>
+            <span class="ai-translation-label">Автоматический перевод · не проверен<xsl:if test="not(ancestor::daf)"><xsl:text> · абзац №</xsl:text><xsl:number level="any" count="p|p-ai" from="daf|header[@type='chapter']"/><xsl:if test="@id"><xsl:text> · </xsl:text><a href="#{@id}"><xsl:text>#</xsl:text><xsl:value-of select="@id"/></a></xsl:if></xsl:if></span>
             <xsl:apply-templates/>
         </p>
     </xsl:template>
