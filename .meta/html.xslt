@@ -52,6 +52,10 @@
       .Lightgreen{background-color: lightgreen}
       .Indigo{background-color: indigo; color: white}
       table{border: 1px black solid}
+      td.halakha-no{background-color:rgba(239,68,68,.15)}
+      td.halakha-exception{background-color:rgba(134,239,172,.33)}
+      td.halakha-partial-dispute{background-color:rgba(234,179,8,.27)}
+      td.halakha-dispute{background-color:rgba(182,92,69,.40)}
       td, th {
         border-left: 1px solid #999;
         border-top: 1px solid #999;
